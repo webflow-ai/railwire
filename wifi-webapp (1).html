@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SwiftNet — Fast, Reliable WiFi</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #04080f;
+    --surface: #0d1520;
+    --card: #111d2e;
+    --accent: #00e5ff;
+    --accent2: #ff6b35;
+    --text: #e8f0f8;
+    --muted: #6b8aaa;
+    --border: rgba(0,229,255,0.12);
+    --glow: 0 0 40px rgba(0,229,255,0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ---- NAV ---- */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 60px;
+    background: rgba(4,8,15,0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+  .logo { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--accent); letter-spacing: -0.5px; }
+  .logo span { color: var(--accent2); }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-cta { background: var(--accent); color: #000; padding: 9px 22px; border-radius: 6px; font-weight: 600; font-size: 0.85rem; cursor: pointer; border: none; font-family: 'DM Sans', sans-serif; transition: opacity 0.2s; }
+  .nav-cta:hover { opacity: 0.85; }
+
+  /* ---- HERO ---- */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    padding: 120px 20px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: -200px; left: 50%; transform: translateX(-50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(0,229,255,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(0,229,255,0.1);
+    border: 1px solid rgba(0,229,255,0.3);
+    color: var(--accent);
+    padding: 6px 16px; border-radius: 100px;
+    font-size: 0.8rem; font-weight: 500;
+    margin-bottom: 28px;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 800; line-height: 1.05;
+    letter-spacing: -2px;
+    animation: fadeUp 0.7s ease 0.1s both;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p {
+    max-width: 540px; margin: 24px auto 40px;
+    color: var(--muted); font-size: 1.1rem; line-height: 1.7;
+    animation: fadeUp 0.7s ease 0.2s both;
+  }
+  .hero-btns { display: flex; gap: 14px; justify-content: center; animation: fadeUp 0.7s ease 0.3s both; }
+  .btn-primary { background: var(--accent); color: #000; padding: 14px 30px; border-radius: 8px; font-weight: 700; font-size: 0.95rem; cursor: pointer; border: none; font-family: 'DM Sans'; transition: transform 0.2s, box-shadow 0.2s; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,229,255,0.3); }
+  .btn-ghost { background: transparent; color: var(--text); padding: 14px 30px; border-radius: 8px; font-weight: 500; font-size: 0.95rem; cursor: pointer; border: 1px solid var(--border); font-family: 'DM Sans'; transition: border-color 0.2s; }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  .stats {
+    display: flex; gap: 48px; justify-content: center; margin-top: 70px;
+    animation: fadeUp 0.7s ease 0.4s both;
+  }
+  .stat-item { text-align: center; }
+  .stat-num { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--accent); }
+  .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+
+  /* ---- PLANS ---- */
+  section { padding: 100px 60px; }
+  .section-tag { color: var(--accent); font-size: 0.8rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .section-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -1px; margin-bottom: 16px; }
+  .section-sub { color: var(--muted); font-size: 1rem; max-width: 480px; }
+
+  .plans-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px; margin-top: 56px;
+  }
+
+  .plan-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 32px;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    cursor: default;
+  }
+  .plan-card:hover { transform: translateY(-6px); box-shadow: var(--glow); border-color: rgba(0,229,255,0.3); }
+  .plan-card.popular {
+    border-color: var(--accent);
+    box-shadow: var(--glow);
+  }
+  .popular-badge {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: #000;
+    padding: 4px 16px; border-radius: 100px;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 1px; white-space: nowrap;
+  }
+  .plan-name { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 6px; }
+  .plan-speed { font-size: 0.85rem; color: var(--accent); font-weight: 500; margin-bottom: 24px; }
+  .plan-price { font-family: 'Syne', sans-serif; font-size: 2.8rem; font-weight: 800; line-height: 1; }
+  .plan-price sup { font-size: 1.2rem; vertical-align: top; margin-top: 8px; color: var(--muted); }
+  .plan-price span { font-size: 0.85rem; color: var(--muted); font-family: 'DM Sans'; font-weight: 400; }
+  .plan-divider { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .plan-features { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+  .plan-features li { font-size: 0.88rem; color: var(--muted); display: flex; align-items: center; gap: 10px; }
+  .plan-features li::before { content: '✓'; color: var(--accent); font-weight: 700; min-width: 16px; }
+  .plan-features li.no::before { content: '✕'; color: #444; }
+  .plan-features li.no { color: #3a4a5a; }
+
+  .plan-btn {
+    width: 100%;
+    padding: 13px; border-radius: 8px;
+    font-weight: 700; font-size: 0.9rem;
+    cursor: pointer; border: none; font-family: 'DM Sans';
+    transition: all 0.2s;
+  }
+  .plan-btn.outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+  .plan-btn.outline:hover { border-color: var(--accent); color: var(--accent); }
+  .plan-btn.filled { background: var(--accent); color: #000; }
+  .plan-btn.filled:hover { box-shadow: 0 6px 20px rgba(0,229,255,0.3); transform: translateY(-1px); }
+
+  /* ---- FEATURES ---- */
+  .features-section { background: var(--surface); }
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 56px; }
+  .feature-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 28px 24px;
+    transition: border-color 0.2s;
+  }
+  .feature-card:hover { border-color: rgba(0,229,255,0.3); }
+  .feature-icon { font-size: 2rem; margin-bottom: 16px; }
+  .feature-card h3 { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+  .feature-card p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+
+  /* ---- MODAL ---- */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.8); z-index: 200;
+    align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 44px 40px;
+    width: 100%; max-width: 520px;
+    max-height: 90vh; overflow-y: auto;
+    position: relative;
+    animation: modalIn 0.3s ease;
+  }
+  @keyframes modalIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+
+  .modal-close {
+    position: absolute; top: 18px; right: 18px;
+    background: none; border: none; color: var(--muted);
+    font-size: 1.4rem; cursor: pointer; line-height: 1;
+    transition: color 0.2s;
+  }
+  .modal-close:hover { color: var(--text); }
+  .modal-plan-badge {
+    display: inline-block;
+    background: rgba(0,229,255,0.1); border: 1px solid rgba(0,229,255,0.3);
+    color: var(--accent); padding: 4px 12px; border-radius: 100px;
+    font-size: 0.78rem; font-weight: 600; margin-bottom: 12px;
+  }
+  .modal h2 { font-family: 'Syne', sans-serif; font-size: 1.6rem; font-weight: 800; margin-bottom: 6px; }
+  .modal-sub { color: var(--muted); font-size: 0.88rem; margin-bottom: 28px; }
+
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 7px; letter-spacing: 0.5px; text-transform: uppercase; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    color: var(--text);
+    font-family: 'DM Sans'; font-size: 0.9rem;
+    transition: border-color 0.2s;
+    outline: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(0,229,255,0.08);
+  }
+  .form-group select option { background: var(--card); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .business-fields { display: none; }
+  .business-fields.show { display: block; }
+
+  .submit-btn {
+    width: 100%; padding: 15px;
+    background: var(--accent); color: #000;
+    border: none; border-radius: 8px;
+    font-weight: 700; font-size: 1rem;
+    font-family: 'DM Sans'; cursor: pointer;
+    margin-top: 8px;
+    transition: all 0.2s;
+  }
+  .submit-btn:hover { box-shadow: 0 8px 24px rgba(0,229,255,0.3); transform: translateY(-1px); }
+
+  /* ---- SUCCESS ---- */
+  .success-screen { display: none; text-align: center; padding: 20px 0; }
+  .success-screen.show { display: block; }
+  .success-icon { font-size: 4rem; margin-bottom: 20px; }
+  .success-screen h2 { font-family: 'Syne', sans-serif; font-size: 1.8rem; font-weight: 800; margin-bottom: 12px; }
+  .success-screen p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+  .success-ref { background: var(--surface); border-radius: 8px; padding: 12px 20px; margin: 20px auto; display: inline-block; font-family: 'Syne', sans-serif; font-size: 1.1rem; color: var(--accent); border: 1px dashed var(--border); }
+
+  /* ---- CONTACT ---- */
+  .contact-strip {
+    background: linear-gradient(135deg, rgba(0,229,255,0.05), rgba(255,107,53,0.05));
+    border-top: 1px solid var(--border);
+    padding: 60px;
+    text-align: center;
+  }
+  .contact-strip h2 { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
+  .contact-strip p { color: var(--muted); margin-bottom: 28px; }
+  .contact-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .contact-btn {
+    padding: 12px 24px; border-radius: 8px;
+    font-weight: 600; font-size: 0.9rem;
+    cursor: pointer; border: none; font-family: 'DM Sans';
+    text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+  }
+  .whatsapp-btn { background: #25d366; color: #fff; }
+  .call-btn { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+
+  /* ---- FOOTER ---- */
+  footer { padding: 30px 60px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+  footer p { color: var(--muted); font-size: 0.82rem; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Scroll reveal */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 768px) {
+    nav { padding: 16px 20px; }
+    .nav-links { display: none; }
+    section { padding: 70px 20px; }
+    .form-row { grid-template-columns: 1fr; }
+    .modal { padding: 32px 24px; }
+    .contact-strip { padding: 50px 20px; }
+    footer { padding: 24px 20px; flex-direction: column; gap: 10px; text-align: center; }
+    .stats { gap: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Swift<span>Net</span></div>
+  <ul class="nav-links">
+    <li><a href="#plans">Plans</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="scrollTo('#plans')">View Plans</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-badge">⚡ Now serving 10,000+ happy homes</div>
+    <h1>Internet That's<br><em>Actually Fast.</em></h1>
+    <p>No buffering. No dead zones. Just blazing-fast WiFi that works every single day — with plans for every budget.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="scrollTo('#plans')">Browse Plans</button>
+      <button class="btn-ghost" onclick="scrollTo('#features')">Why SwiftNet?</button>
+    </div>
+    <div class="stats">
+      <div class="stat-item"><div class="stat-num">99.9%</div><div class="stat-label">Uptime Guarantee</div></div>
+      <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Support</div></div>
+      <div class="stat-item"><div class="stat-num">1 Gbps</div><div class="stat-label">Max Speed</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section id="plans">
+  <div class="section-tag">Pricing Plans</div>
+  <div class="section-title">Simple, Transparent Pricing</div>
+  <div class="section-sub">Pick a plan. Get connected. No hidden fees, no surprise bills.</div>
+
+  <div class="plans-grid">
+
+    <!-- Basic -->
+    <div class="plan-card reveal">
+      <div class="plan-name">Basic Home</div>
+      <div class="plan-speed">📶 40 Mbps Speed</div>
+      <div class="plan-price"><sup>₹</sup>399<span>/month</span></div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li>40 Mbps Download Speed</li>
+        <li>Unlimited Data</li>
+        <li>1 Device Connection</li>
+        <li>Email Support</li>
+        <li>Free Installation</li>
+        <li class="no">Static IP</li>
+        <li class="no">Priority Support</li>
+      </ul>
+      <button class="plan-btn outline" onclick="openModal('Basic Home', '₹399/mo', 'home')">Get Started</button>
+    </div>
+
+    <!-- Standard — popular -->
+    <div class="plan-card popular reveal">
+      <div class="popular-badge">⚡ MOST POPULAR</div>
+      <div class="plan-name">Standard Home</div>
+      <div class="plan-speed">📶 100 Mbps Speed</div>
+      <div class="plan-price"><sup>₹</sup>699<span>/month</span></div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li>100 Mbps Download Speed</li>
+        <li>Unlimited Data</li>
+        <li>Up to 5 Devices</li>
+        <li>24/7 Chat Support</li>
+        <li>Free Installation + Router</li>
+        <li class="no">Static IP</li>
+        <li class="no">Dedicated Account Manager</li>
+      </ul>
+      <button class="plan-btn filled" onclick="openModal('Standard Home', '₹699/mo', 'home')">Get Started</button>
+    </div>
+
+    <!-- Premium Home -->
+    <div class="plan-card reveal">
+      <div class="plan-name">Premium Home</div>
+      <div class="plan-speed">📶 300 Mbps Speed</div>
+      <div class="plan-price"><sup>₹</sup>1,099<span>/month</span></div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li>300 Mbps Download Speed</li>
+        <li>Unlimited Data</li>
+        <li>Up to 10 Devices</li>
+        <li>Priority 24/7 Support</li>
+        <li>Free Installation + Mesh WiFi</li>
+        <li>Static IP Included</li>
+        <li class="no">Dedicated Account Manager</li>
+      </ul>
+      <button class="plan-btn outline" onclick="openModal('Premium Home', '₹1,099/mo', 'home')">Get Started</button>
+    </div>
+
+    <!-- Business -->
+    <div class="plan-card reveal" style="border-color: rgba(255,107,53,0.3);">
+      <div class="plan-name" style="color: var(--accent2);">Business Pro</div>
+      <div class="plan-speed" style="color: var(--accent2);">📶 1 Gbps Speed</div>
+      <div class="plan-price"><sup>₹</sup>2,499<span>/month</span></div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li>1 Gbps Symmetrical Speed</li>
+        <li>Unlimited Data</li>
+        <li>Unlimited Devices</li>
+        <li>Dedicated Account Manager</li>
+        <li>SLA with 4-hour Response</li>
+        <li>Static IP Included</li>
+        <li>GST Invoice + Annual Billing</li>
+      </ul>
+      <button class="plan-btn outline" style="border-color: rgba(255,107,53,0.4); color: var(--accent2);" onclick="openModal('Business Pro', '₹2,499/mo', 'business')">Get Started</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="features" class="features-section">
+  <div class="section-tag">Why Choose Us</div>
+  <div class="section-title">Built for the Modern Home</div>
+  <div class="section-sub">Every feature designed to keep you connected, always.</div>
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-icon">🚀</div>
+      <h3>Blazing Fast Speeds</h3>
+      <p>Fiber-grade speeds to every home. Stream 4K, game online, and video call without any lag.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🔒</div>
+      <h3>Secure Network</h3>
+      <p>Built-in firewall and WPA3 encryption on every connection. Your data, your privacy.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🛠️</div>
+      <h3>Free Installation</h3>
+      <p>Our technicians set everything up within 48 hours of signup — completely free of charge.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">📞</div>
+      <h3>24/7 Support</h3>
+      <p>Real humans available via call, chat, or WhatsApp round the clock. No bots, just help.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">📊</div>
+      <h3>No Data Caps</h3>
+      <p>All plans come with unlimited data. Download, stream, and upload as much as you want.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🔄</div>
+      <h3>Easy Plan Upgrades</h3>
+      <p>Need more speed? Upgrade your plan anytime from your customer portal with one click.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-strip" id="contact">
+  <h2>Questions? We're Here.</h2>
+  <p>Reach out before you buy — we'll help you pick the right plan.</p>
+  <div class="contact-btns">
+    <a class="contact-btn whatsapp-btn" href="https://wa.me/919876543210" target="_blank">💬 WhatsApp Us</a>
+    <a class="contact-btn call-btn" href="tel:+919876543210">📞 Call: 98765 43210</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 SwiftNet Internet Services. All rights reserved.</p>
+  <p>Made with ❤️ for fast internet.</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModalDirect()">✕</button>
+
+    <!-- FORM -->
+    <div id="formSection">
+      <div class="modal-plan-badge" id="modalPlanBadge">Basic Home — ₹399/mo</div>
+      <h2>Let's Get You Connected</h2>
+      <p class="modal-sub">Fill in your details and our team will contact you within 2 hours.</p>
+
+      <form id="signupForm" onsubmit="handleSubmit(event)">
+        <input type="hidden" id="selectedPlan">
+        <input type="hidden" id="planType">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name *</label>
+            <input type="text" placeholder="Ravi" required>
+          </div>
+          <div class="form-group">
+            <label>Last Name *</label>
+            <input type="text" placeholder="Kumar" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Mobile Number *</label>
+          <input type="tel" placeholder="+91 98765 43210" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" placeholder="ravi@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label>Installation Address *</label>
+          <input type="text" placeholder="House/Flat No., Building Name" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>City *</label>
+            <input type="text" placeholder="Mumbai" required>
+          </div>
+          <div class="form-group">
+            <label>PIN Code *</label>
+            <input type="text" placeholder="400001" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Installation Date</label>
+          <input type="date">
+        </div>
+
+        <!-- BUSINESS ONLY -->
+        <div class="business-fields" id="businessFields">
+          <div class="form-group">
+            <label>Business / Company Name *</label>
+            <input type="text" placeholder="ABC Technologies Pvt. Ltd.">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>GST Number</label>
+              <input type="text" placeholder="22AAAAA0000A1Z5">
+            </div>
+            <div class="form-group">
+              <label>No. of Connections</label>
+              <select>
+                <option>1–5</option>
+                <option>5–20</option>
+                <option>20–50</option>
+                <option>50+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Billing Preference</label>
+            <select>
+              <option>Monthly</option>
+              <option>Quarterly (5% off)</option>
+              <option>Annual (15% off)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>How did you hear about us?</label>
+          <select>
+            <option value="">Select...</option>
+            <option>Friend / Family Referral</option>
+            <option>Google Search</option>
+            <option>Social Media</option>
+            <option>Pamphlet / Poster</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <button type="submit" class="submit-btn">🚀 Submit & Get Connected</button>
+      </form>
+    </div>
+
+    <!-- SUCCESS -->
+    <div class="success-screen" id="successScreen">
+      <div class="success-icon">🎉</div>
+      <h2>You're on the list!</h2>
+      <p>Our team will call you within <strong>2 hours</strong> to confirm your installation and payment details.</p>
+      <div class="success-ref" id="refNumber">Ref #SN-2025-0000</div>
+      <p style="margin-top:12px; font-size: 0.82rem;">Save this reference number for your records.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Scroll helper
+  function scrollTo(id) {
+    document.querySelector(id).scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Modal
+  function openModal(planName, price, type) {
+    document.getElementById('modalPlanBadge').textContent = planName + ' — ' + price;
+    document.getElementById('selectedPlan').value = planName;
+    document.getElementById('planType').value = type;
+
+    const bf = document.getElementById('businessFields');
+    if (type === 'business') {
+      bf.classList.add('show');
+      bf.querySelectorAll('input[type=text], input[type=email]').forEach(i => i.setAttribute('required',''));
+    } else {
+      bf.classList.remove('show');
+      bf.querySelectorAll('input').forEach(i => i.removeAttribute('required'));
+    }
+
+    // reset
+    document.getElementById('formSection').style.display = '';
+    document.getElementById('successScreen').classList.remove('show');
+    document.getElementById('signupForm').reset();
+    document.getElementById('modalOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal(e) {
+    if (e.target === document.getElementById('modalOverlay')) closeModalDirect();
+  }
+  function closeModalDirect() {
+    document.getElementById('modalOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    // Generate reference
+    const ref = 'SN-' + new Date().getFullYear() + '-' + String(Math.floor(Math.random()*9000)+1000);
+    document.getElementById('refNumber').textContent = 'Ref #' + ref;
+    document.getElementById('formSection').style.display = 'none';
+    document.getElementById('successScreen').classList.add('show');
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

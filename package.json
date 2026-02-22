@@ -1,0 +1,16 @@
+{
+  "name": "swiftnet-wifi",
+  "version": "1.0.0",
+  "description": "SwiftNet WiFi — Fast, Reliable Internet Service",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}

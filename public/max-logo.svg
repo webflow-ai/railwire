@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
+  <!-- Hexagon icon mark -->
+  <polygon points="20,4 36,4 44,18 36,32 20,32 12,18" fill="rgba(41,171,226,0.12)" stroke="#29ABE2" stroke-width="2"/>
+  <!-- Wifi signal arcs -->
+  <circle cx="28" cy="20" r="3.5" fill="#29ABE2"/>
+  <path d="M22 14.5 Q28 10 34 14.5" stroke="#29ABE2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M18 11 Q28 4.5 38 11" stroke="#29ABE2" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+  <!-- "M" letter — two vertical bars + diagonal -->
+  <rect x="54" y="6" width="5" height="26" rx="2" fill="#1a1a1a"/>
+  <rect x="76" y="6" width="5" height="26" rx="2" fill="#1a1a1a"/>
+  <polygon points="54,6 59,6 67.5,20 76,6 81,6 67.5,24" fill="#1a1a1a"/>
+
+  <!-- "a" letter (blue) — circle + right bar -->
+  <circle cx="95" cy="24" r="8" fill="none" stroke="#29ABE2" stroke-width="5"/>
+  <rect x="101" y="16" width="4.5" height="16" rx="2" fill="#29ABE2"/>
+
+  <!-- "X" letter — two diagonals -->
+  <line x1="112" y1="6" x2="128" y2="32" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
+  <line x1="128" y1="6" x2="112" y2="32" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- "NETWORK" — small caps bar below wordmark -->
+  <rect x="54" y="37" width="82" height="1.5" fill="#e2e8f0" rx="1"/>
+
+  <!-- N -->
+  <rect x="54" y="42" width="2.5" height="11" rx="0.5" fill="#64748b"/>
+  <line x1="54" y1="42" x2="61" y2="53" stroke="#64748b" stroke-width="2.5" stroke-linecap="square"/>
+  <rect x="59" y="42" width="2.5" height="11" rx="0.5" fill="#64748b"/>
+  <!-- E -->
+  <rect x="65" y="42" width="2.5" height="11" rx="0.5" fill="#64748b"/>
+  <rect x="65" y="42" width="8" height="2.5" rx="0.5" fill="#64748b"/>
+  <rect x="65" y="46" width="6" height="2" rx="0.5" fill="#64748b"/>
+  <rect x="65" y="50.5" width="8" height="2.5" rx="0.5" fill="#64748b"/>
+  <!-- T -->
+  <rect x="77" y="42" width="9" height="2.5" rx="0.5" fill="#64748b"/>
+  <rect x="80" y="44" width="2.5" height="9" rx="0.5" fill="#64748b"/>
+  <!-- W -->
+  <line x1="90" y1="42" x2="92" y2="53" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="92" y1="53" x2="94" y2="46" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="94" y1="46" x2="96" y2="53" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="96" y1="53" x2="98" y2="42" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <!-- O -->
+  <rect x="101" y="42" width="2.5" height="11" rx="1" fill="#64748b"/>
+  <rect x="109" y="42" width="2.5" height="11" rx="1" fill="#64748b"/>
+  <rect x="101" y="42" width="11" height="2.5" rx="1" fill="#64748b"/>
+  <rect x="101" y="50.5" width="11" height="2.5" rx="1" fill="#64748b"/>
+  <!-- R -->
+  <rect x="116" y="42" width="2.5" height="11" rx="0.5" fill="#64748b"/>
+  <path d="M118.5 42 Q126 42 126 47 Q126 52 118.5 52" stroke="#64748b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <line x1="120" y1="50" x2="126" y2="53" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- K -->
+  <rect x="130" y="42" width="2.5" height="11" rx="0.5" fill="#64748b"/>
+  <line x1="130" y1="47" x2="138" y2="42" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="130" y1="47" x2="138" y2="53" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- "powered by RailWire" tiny -->
+  <rect x="54" y="56" width="136" height="0" rx="0" fill="none"/>
+</svg>

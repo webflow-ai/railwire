@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RailWire — Broadband Internet Service</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a1f44;
+    --navy-dark: #061530;
+    --navy-mid: #122a5c;
+    --orange: #f47920;
+    --orange-light: #ff9a45;
+    --orange-dark: #d96500;
+    --white: #ffffff;
+    --light-bg: #f4f7fc;
+    --light-card: #eef2f9;
+    --text: #1a2d4f;
+    --muted: #6b82a8;
+    --border: rgba(10,31,68,0.12);
+    --shadow: 0 4px 24px rgba(10,31,68,0.12);
+    --shadow-lg: 0 12px 48px rgba(10,31,68,0.18);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ===== NAV ===== */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 200;
+    background: var(--navy-dark);
+    padding: 0 60px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  /* SVG Logo */
+  .logo-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .logo-icon { width: 40px; height: 40px; }
+  .logo-text { display: flex; flex-direction: column; line-height: 1; }
+  .logo-rail { font-size: 1.15rem; font-weight: 700; color: var(--white); letter-spacing: 0.5px; }
+  .logo-wire { font-size: 0.7rem; font-weight: 500; color: var(--orange); letter-spacing: 3px; text-transform: uppercase; }
+
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--orange); }
+
+  .nav-cta {
+    background: var(--orange); color: var(--white);
+    padding: 10px 22px; border-radius: 6px;
+    font-weight: 600; font-size: 0.85rem;
+    border: none; cursor: pointer; font-family: 'Poppins';
+    transition: background 0.2s, transform 0.2s;
+  }
+  .nav-cta:hover { background: var(--orange-dark); transform: translateY(-1px); }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, #1a3a6e 100%);
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 100px 60px 80px;
+    position: relative; overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; right: -100px; top: 50%; transform: translateY(-50%);
+    width: 650px; height: 650px;
+    background: radial-gradient(circle, rgba(244,121,32,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* decorative circles */
+  .hero-deco {
+    position: absolute; right: 60px; top: 50%; transform: translateY(-50%);
+    opacity: 0.07;
+  }
+  .hero-deco svg { width: 500px; height: 500px; }
+
+  .hero-content { max-width: 620px; position: relative; z-index: 2; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(244,121,32,0.15);
+    border: 1px solid rgba(244,121,32,0.35);
+    color: var(--orange-light);
+    padding: 7px 16px; border-radius: 100px;
+    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.5px;
+    margin-bottom: 28px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 800; line-height: 1.1;
+    color: var(--white);
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+    animation: fadeUp 0.7s ease 0.1s both;
+  }
+  .hero h1 span { color: var(--orange); }
+
+  .hero p {
+    font-size: 1rem; color: rgba(255,255,255,0.65);
+    line-height: 1.75; margin-bottom: 36px;
+    animation: fadeUp 0.7s ease 0.2s both;
+    max-width: 500px;
+  }
+
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; animation: fadeUp 0.7s ease 0.3s both; }
+  .btn-orange {
+    background: var(--orange); color: var(--white);
+    padding: 14px 30px; border-radius: 8px;
+    font-weight: 700; font-size: 0.9rem;
+    border: none; cursor: pointer; font-family: 'Poppins';
+    transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+  }
+  .btn-orange:hover { background: var(--orange-dark); box-shadow: 0 8px 24px rgba(244,121,32,0.4); transform: translateY(-2px); }
+  .btn-outline-white {
+    background: transparent; color: var(--white);
+    padding: 14px 30px; border-radius: 8px;
+    font-weight: 600; font-size: 0.9rem;
+    border: 1.5px solid rgba(255,255,255,0.3); cursor: pointer; font-family: 'Poppins';
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .btn-outline-white:hover { border-color: var(--orange); color: var(--orange); }
+
+  .hero-stats {
+    display: flex; gap: 40px; margin-top: 56px;
+    animation: fadeUp 0.7s ease 0.4s both;
+    padding-top: 36px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .stat-num { font-size: 1.9rem; font-weight: 800; color: var(--orange); }
+  .stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.5); margin-top: 2px; font-weight: 500; }
+
+  /* ===== TRUST BAR ===== */
+  .trust-bar {
+    background: var(--orange);
+    padding: 16px 60px;
+    display: flex; align-items: center; justify-content: center; gap: 48px;
+    flex-wrap: wrap;
+  }
+  .trust-item { display: flex; align-items: center; gap: 8px; color: white; font-size: 0.82rem; font-weight: 600; }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 90px 60px; }
+  .section-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+  .section-title { font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 800; color: var(--navy); letter-spacing: -0.5px; margin-bottom: 12px; line-height: 1.15; }
+  .section-sub { color: var(--muted); font-size: 0.95rem; line-height: 1.7; max-width: 480px; }
+
+  /* ===== PLANS ===== */
+  .plans-section { background: var(--light-bg); }
+  .plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 24px; margin-top: 52px; }
+
+  .plan-card {
+    background: var(--white);
+    border: 2px solid transparent;
+    border-radius: 16px;
+    padding: 36px 28px 32px;
+    box-shadow: var(--shadow);
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  }
+  .plan-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--orange); }
+  .plan-card.popular { border-color: var(--orange); }
+  .plan-card.business { border-color: var(--navy); }
+
+  .popular-badge {
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: var(--orange); color: white;
+    padding: 5px 18px; border-radius: 100px;
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; white-space: nowrap;
+  }
+  .business-badge {
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: var(--navy); color: white;
+    padding: 5px 18px; border-radius: 100px;
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; white-space: nowrap;
+  }
+
+  .plan-type { font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .plan-name { font-size: 1.3rem; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+  .plan-speed { font-size: 0.82rem; font-weight: 600; color: var(--orange); margin-bottom: 22px; background: rgba(244,121,32,0.08); display: inline-block; padding: 3px 10px; border-radius: 100px; }
+
+  .plan-price { display: flex; align-items: baseline; gap: 2px; margin-bottom: 6px; }
+  .price-cur { font-size: 1.2rem; font-weight: 700; color: var(--navy); margin-top: 6px; }
+  .price-num { font-size: 3rem; font-weight: 800; color: var(--navy); line-height: 1; }
+  .price-per { font-size: 0.8rem; color: var(--muted); margin-left: 4px; }
+  .plan-validity { font-size: 0.75rem; color: var(--muted); margin-bottom: 22px; }
+
+  .plan-divider { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+
+  .plan-features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+  .plan-features li {
+    font-size: 0.83rem; color: var(--text);
+    display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;
+  }
+  .feat-check { color: var(--orange); font-size: 0.85rem; margin-top: 1px; flex-shrink: 0; }
+  .feat-x { color: #ccc; font-size: 0.85rem; margin-top: 1px; flex-shrink: 0; }
+  .plan-features li.no { color: #bbb; }
+
+  .plan-btn {
+    width: 100%; padding: 13px;
+    border-radius: 8px; font-weight: 700; font-size: 0.88rem;
+    cursor: pointer; border: none; font-family: 'Poppins';
+    transition: all 0.2s;
+  }
+  .plan-btn.primary { background: var(--orange); color: white; }
+  .plan-btn.primary:hover { background: var(--orange-dark); box-shadow: 0 6px 20px rgba(244,121,32,0.35); transform: translateY(-1px); }
+  .plan-btn.secondary { background: white; color: var(--navy); border: 2px solid var(--navy); }
+  .plan-btn.secondary:hover { background: var(--navy); color: white; }
+  .plan-btn.biz { background: var(--navy); color: white; }
+  .plan-btn.biz:hover { background: var(--navy-dark); transform: translateY(-1px); }
+
+  /* ===== FEATURES ===== */
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; margin-top: 52px; }
+  .feat-card {
+    padding: 30px 24px;
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  }
+  .feat-card:hover { border-color: var(--orange); box-shadow: 0 8px 28px rgba(244,121,32,0.1); transform: translateY(-4px); }
+  .feat-icon-wrap {
+    width: 52px; height: 52px;
+    background: rgba(244,121,32,0.1);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; margin-bottom: 18px;
+  }
+  .feat-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .feat-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.65; }
+
+  /* ===== HOW IT WORKS ===== */
+  .hiw-section { background: var(--navy-dark); }
+  .hiw-section .section-title { color: white; }
+  .hiw-section .section-sub { color: rgba(255,255,255,0.5); }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; margin-top: 52px; }
+  .step { text-align: center; position: relative; }
+  .step:not(:last-child)::after {
+    content: '→';
+    position: absolute; right: -16px; top: 26px;
+    color: rgba(244,121,32,0.4); font-size: 1.5rem;
+  }
+  .step-num {
+    width: 56px; height: 56px;
+    background: var(--orange); color: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; font-weight: 800;
+    margin: 0 auto 16px;
+  }
+  .step h3 { font-size: 0.95rem; font-weight: 700; color: white; margin-bottom: 8px; }
+  .step p { font-size: 0.8rem; color: rgba(255,255,255,0.5); line-height: 1.65; }
+
+  /* ===== MODAL ===== */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(6,21,48,0.85); z-index: 500;
+    align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-overlay.active { display: flex; }
+  .modal {
+    background: white; border-radius: 20px;
+    width: 100%; max-width: 540px;
+    max-height: 92vh; overflow-y: auto;
+    position: relative;
+    animation: modalIn 0.3s ease;
+  }
+  @keyframes modalIn { from { opacity: 0; transform: translateY(20px) scale(0.97); } to { opacity: 1; transform: none; } }
+
+  .modal-header {
+    background: var(--navy-dark);
+    padding: 28px 36px 24px;
+    border-radius: 20px 20px 0 0;
+    position: relative;
+  }
+  .modal-close {
+    position: absolute; top: 16px; right: 16px;
+    background: rgba(255,255,255,0.1); border: none;
+    color: white; width: 32px; height: 32px;
+    border-radius: 50%; font-size: 1rem;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    transition: background 0.2s;
+  }
+  .modal-close:hover { background: rgba(255,255,255,0.2); }
+
+  .modal-plan-chip {
+    display: inline-block;
+    background: rgba(244,121,32,0.2); border: 1px solid rgba(244,121,32,0.4);
+    color: var(--orange-light); padding: 3px 12px;
+    border-radius: 100px; font-size: 0.72rem; font-weight: 600;
+    margin-bottom: 10px; letter-spacing: 0.5px;
+  }
+  .modal-header h2 { font-size: 1.4rem; font-weight: 800; color: white; margin-bottom: 4px; }
+  .modal-header p { font-size: 0.82rem; color: rgba(255,255,255,0.55); }
+
+  .modal-body { padding: 28px 36px 36px; }
+
+  .form-group { margin-bottom: 16px; }
+  .form-group label { display: block; font-size: 0.72rem; font-weight: 700; color: var(--navy); letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; background: var(--light-bg);
+    border: 1.5px solid var(--border); border-radius: 8px;
+    padding: 11px 14px; color: var(--text);
+    font-family: 'Poppins'; font-size: 0.875rem; outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .form-group input:focus, .form-group select:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(244,121,32,0.1);
+    background: white;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .business-fields { display: none; }
+  .business-fields.show { display: block; }
+
+  .form-section-title {
+    font-size: 0.75rem; font-weight: 700; color: var(--orange);
+    text-transform: uppercase; letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+    margin: 20px 0 14px;
+  }
+
+  .submit-btn {
+    width: 100%; padding: 15px;
+    background: var(--orange); color: white;
+    border: none; border-radius: 10px;
+    font-weight: 700; font-size: 0.95rem;
+    font-family: 'Poppins'; cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+  .submit-btn:hover { background: var(--orange-dark); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(244,121,32,0.3); }
+
+  /* success */
+  .success-screen { display: none; padding: 48px 36px; text-align: center; }
+  .success-screen.show { display: block; }
+  .success-icon { font-size: 3.5rem; margin-bottom: 16px; }
+  .success-screen h2 { font-size: 1.6rem; font-weight: 800; color: var(--navy); margin-bottom: 10px; }
+  .success-screen p { font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+  .ref-box {
+    background: var(--light-bg); border: 2px dashed var(--orange);
+    border-radius: 10px; padding: 14px 24px;
+    margin: 20px auto; display: inline-block;
+    font-size: 1.1rem; font-weight: 800; color: var(--navy); letter-spacing: 1px;
+  }
+  .close-success {
+    margin-top: 20px; padding: 12px 28px;
+    background: var(--navy); color: white;
+    border: none; border-radius: 8px; font-weight: 700; font-size: 0.875rem;
+    font-family: 'Poppins'; cursor: pointer;
+  }
+
+  /* ===== CONTACT ===== */
+  .contact-section {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+    text-align: center; padding: 80px 60px;
+  }
+  .contact-section h2 { font-size: 2rem; font-weight: 800; color: white; margin-bottom: 10px; }
+  .contact-section p { color: rgba(255,255,255,0.55); margin-bottom: 32px; font-size: 0.95rem; }
+  .contact-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .c-btn {
+    padding: 13px 26px; border-radius: 8px;
+    font-weight: 600; font-size: 0.88rem;
+    cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'Poppins';
+  }
+  .wa-btn { background: #25d366; color: white; }
+  .call-btn { background: white; color: var(--navy); }
+  .email-btn { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.3); }
+  .email-btn:hover { border-color: var(--orange); color: var(--orange); }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--navy-dark);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 24px 60px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+  footer p { color: rgba(255,255,255,0.35); font-size: 0.78rem; }
+  .footer-railtel { color: rgba(255,255,255,0.35); font-size: 0.78rem; }
+  .footer-railtel span { color: var(--orange); }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  @media (max-width: 768px) {
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    section { padding: 60px 20px; }
+    .hero { padding: 90px 20px 60px; }
+    .hero-deco { display: none; }
+    .hero-stats { gap: 24px; flex-wrap: wrap; }
+    .form-row { grid-template-columns: 1fr; }
+    .modal-body, .modal-header { padding-left: 24px; padding-right: 24px; }
+    .trust-bar { padding: 14px 20px; gap: 20px; }
+    .contact-section { padding: 60px 20px; }
+    footer { padding: 20px; flex-direction: column; text-align: center; }
+    .step::after { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="logo-wrap" href="#">
+    <!-- Railwire-style SVG logo -->
+    <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="40" height="40" rx="8" fill="#0a1f44"/>
+      <!-- WiFi arcs in orange -->
+      <path d="M20 30 C20 30 20 30 20 30" stroke="#f47920" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="20" cy="30" r="2.5" fill="#f47920"/>
+      <path d="M13.5 24.5 C15.4 22.5 17.6 21.5 20 21.5 C22.4 21.5 24.6 22.5 26.5 24.5" stroke="#f47920" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M9.5 20.5 C12.8 17 16.2 15.3 20 15.3 C23.8 15.3 27.2 17 30.5 20.5" stroke="#f47920" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M6 16.5 C10.3 11.5 14.9 9 20 9 C25.1 9 29.7 11.5 34 16.5" stroke="rgba(244,121,32,0.45)" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </svg>
+    <div class="logo-text">
+      <span class="logo-rail">Rail<span style="color:var(--orange)">Wire</span></span>
+      <span class="logo-wire">Broadband</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#plans">Plans & Pricing</a></li>
+    <li><a href="#features">Why RailWire</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#contact">Support</a></li>
+  </ul>
+  <button class="nav-cta" onclick="scrollSec('#plans')">Buy a Plan</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">🚄 Powered by Indian Railways — RailTel Corporation of India</div>
+    <h1>India's Most<br>Trusted <span>Broadband</span><br>Network.</h1>
+    <p>RailWire brings you high-speed fiber internet backed by RailTel's nationwide infrastructure. Reliable, affordable, and available across 400+ cities.</p>
+    <div class="hero-btns">
+      <button class="btn-orange" onclick="scrollSec('#plans')">View Plans & Pricing</button>
+      <button class="btn-outline-white" onclick="scrollSec('#how')">How to Connect</button>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">400+</div>
+        <div class="stat-label">Cities Covered</div>
+      </div>
+      <div>
+        <div class="stat-num">99.9%</div>
+        <div class="stat-label">Uptime SLA</div>
+      </div>
+      <div>
+        <div class="stat-num">1 Gbps</div>
+        <div class="stat-label">Max Speed</div>
+      </div>
+      <div>
+        <div class="stat-num">24/7</div>
+        <div class="stat-label">Support</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative background arcs -->
+  <div class="hero-deco">
+    <svg viewBox="0 0 500 500" fill="none">
+      <circle cx="250" cy="250" r="200" stroke="white" stroke-width="1.5"/>
+      <circle cx="250" cy="250" r="150" stroke="white" stroke-width="1"/>
+      <circle cx="250" cy="250" r="100" stroke="white" stroke-width="1"/>
+      <circle cx="250" cy="250" r="50" stroke="white" stroke-width="1"/>
+      <circle cx="250" cy="250" r="10" fill="white"/>
+    </svg>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">✅ No Hidden Charges</div>
+  <div class="trust-item">✅ Free Installation</div>
+  <div class="trust-item">✅ Unlimited Data All Plans</div>
+  <div class="trust-item">✅ Govt. of India Backed</div>
+  <div class="trust-item">✅ GST Invoice Available</div>
+</div>
+
+<!-- PLANS -->
+<section class="plans-section" id="plans">
+  <div class="section-label">Pricing Plans</div>
+  <div class="section-title">Choose Your RailWire Plan</div>
+  <div class="section-sub">All plans include unlimited data, free installation, and 24/7 support. No lock-in contracts.</div>
+
+  <div class="plans-grid">
+
+    <!-- Basic -->
+    <div class="plan-card reveal">
+      <div class="plan-type">Home</div>
+      <div class="plan-name">Basic Broadband</div>
+      <div class="plan-speed">⚡ 40 Mbps</div>
+      <div class="plan-price">
+        <span class="price-cur">₹</span>
+        <span class="price-num">399</span>
+        <span class="price-per">/month</span>
+      </div>
+      <div class="plan-validity">📅 30 Days Validity</div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li><span class="feat-check">✓</span> 40 Mbps Download Speed</li>
+        <li><span class="feat-check">✓</span> Unlimited Data</li>
+        <li><span class="feat-check">✓</span> Up to 2 Devices</li>
+        <li><span class="feat-check">✓</span> Free Installation</li>
+        <li><span class="feat-check">✓</span> Email Support</li>
+        <li class="no"><span class="feat-x">✕</span> Static IP</li>
+        <li class="no"><span class="feat-x">✕</span> Priority Support</li>
+      </ul>
+      <button class="plan-btn secondary" onclick="openModal('Basic Broadband', '₹399/month', 'home')">Get Started</button>
+    </div>
+
+    <!-- Standard -->
+    <div class="plan-card popular reveal">
+      <div class="popular-badge">⭐ MOST POPULAR</div>
+      <div class="plan-type">Home</div>
+      <div class="plan-name">Standard Broadband</div>
+      <div class="plan-speed">⚡ 100 Mbps</div>
+      <div class="plan-price">
+        <span class="price-cur">₹</span>
+        <span class="price-num">699</span>
+        <span class="price-per">/month</span>
+      </div>
+      <div class="plan-validity">📅 30 Days Validity</div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li><span class="feat-check">✓</span> 100 Mbps Download Speed</li>
+        <li><span class="feat-check">✓</span> Unlimited Data</li>
+        <li><span class="feat-check">✓</span> Up to 5 Devices</li>
+        <li><span class="feat-check">✓</span> Free Installation + WiFi Router</li>
+        <li><span class="feat-check">✓</span> 24/7 Phone & Chat Support</li>
+        <li class="no"><span class="feat-x">✕</span> Static IP</li>
+        <li class="no"><span class="feat-x">✕</span> Dedicated Manager</li>
+      </ul>
+      <button class="plan-btn primary" onclick="openModal('Standard Broadband', '₹699/month', 'home')">Get Started</button>
+    </div>
+
+    <!-- Premium -->
+    <div class="plan-card reveal">
+      <div class="plan-type">Home</div>
+      <div class="plan-name">Premium Broadband</div>
+      <div class="plan-speed">⚡ 300 Mbps</div>
+      <div class="plan-price">
+        <span class="price-cur">₹</span>
+        <span class="price-num">1,099</span>
+        <span class="price-per">/month</span>
+      </div>
+      <div class="plan-validity">📅 30 Days Validity</div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li><span class="feat-check">✓</span> 300 Mbps Download Speed</li>
+        <li><span class="feat-check">✓</span> Unlimited Data</li>
+        <li><span class="feat-check">✓</span> Up to 10 Devices</li>
+        <li><span class="feat-check">✓</span> Free Mesh WiFi Setup</li>
+        <li><span class="feat-check">✓</span> Priority 24/7 Support</li>
+        <li><span class="feat-check">✓</span> Static IP Included</li>
+        <li class="no"><span class="feat-x">✕</span> Dedicated Manager</li>
+      </ul>
+      <button class="plan-btn secondary" onclick="openModal('Premium Broadband', '₹1,099/month', 'home')">Get Started</button>
+    </div>
+
+    <!-- Business -->
+    <div class="plan-card business reveal">
+      <div class="business-badge">🏢 ENTERPRISE</div>
+      <div class="plan-type">Business</div>
+      <div class="plan-name">Business Leased Line</div>
+      <div class="plan-speed">⚡ 1 Gbps Symmetrical</div>
+      <div class="plan-price">
+        <span class="price-cur">₹</span>
+        <span class="price-num">2,499</span>
+        <span class="price-per">/month</span>
+      </div>
+      <div class="plan-validity">📅 30 Days · Annual Billing Available</div>
+      <hr class="plan-divider">
+      <ul class="plan-features">
+        <li><span class="feat-check">✓</span> 1 Gbps Upload + Download</li>
+        <li><span class="feat-check">✓</span> Unlimited Data</li>
+        <li><span class="feat-check">✓</span> Unlimited Devices / Connections</li>
+        <li><span class="feat-check">✓</span> Dedicated Account Manager</li>
+        <li><span class="feat-check">✓</span> 4-Hour Response SLA</li>
+        <li><span class="feat-check">✓</span> Static IP Included</li>
+        <li><span class="feat-check">✓</span> GST Invoice + Annual Billing</li>
+      </ul>
+      <button class="plan-btn biz" onclick="openModal('Business Leased Line', '₹2,499/month', 'business')">Contact for Enterprise</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY RAILWIRE -->
+<section id="features">
+  <div class="section-label">Why Choose Us</div>
+  <div class="section-title">The RailWire Advantage</div>
+  <div class="section-sub">Built on India's most extensive fiber network — the Indian Railways backbone.</div>
+  <div class="features-grid">
+    <div class="feat-card reveal">
+      <div class="feat-icon-wrap">🚄</div>
+      <h3>Railway Backbone</h3>
+      <p>Runs on RailTel's 60,000+ km fiber optic network across India — one of the largest networks in the country.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon-wrap">🔒</div>
+      <h3>Secure & Reliable</h3>
+      <p>Government-grade network security with WPA3 encryption. Your data is always protected.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon-wrap">📡</div>
+      <h3>True Unlimited Data</h3>
+      <p>No FUP, no throttling, no data caps. Download, stream, and game as much as you want, every day.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon-wrap">🛠️</div>
+      <h3>Free Installation</h3>
+      <p>Our certified technicians install everything within 48 hours of plan purchase — at zero extra cost.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon-wrap">📞</div>
+      <h3>24/7 Customer Support</h3>
+      <p>Call, WhatsApp, or email us any time. Real people, real solutions — no bots, no waiting queues.</p>
+    </div>
+    <div class="feat-card reveal">
+      <div class="feat-icon-wrap">🧾</div>
+      <h3>GST Invoice Ready</h3>
+      <p>Proper GST-compliant invoices for all plans. Perfect for home office and business expense claims.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="hiw-section">
+  <div class="section-label">Process</div>
+  <div class="section-title">Get Connected in 3 Easy Steps</div>
+  <div class="section-sub" style="color:rgba(255,255,255,0.5)">From sign-up to surfing — we handle everything.</div>
+  <div class="steps">
+    <div class="step reveal">
+      <div class="step-num">1</div>
+      <h3>Choose Your Plan</h3>
+      <p>Pick the plan that fits your speed needs and budget. No hidden fees or surprises.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">2</div>
+      <h3>Fill Your Details</h3>
+      <p>Submit your name, address, and preferred installation date in our simple form.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">3</div>
+      <h3>We Call You</h3>
+      <p>Our team contacts you within 2 hours to confirm and schedule your installation.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">4</div>
+      <h3>Go Live!</h3>
+      <p>Technician arrives, installs the connection, and you're online — usually within 48 hours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <h2>Need Help Choosing a Plan?</h2>
+  <p>Our team is available 24/7. Call us, WhatsApp us, or send an email — we'll respond fast.</p>
+  <div class="contact-btns">
+    <a class="c-btn wa-btn" href="https://wa.me/918800000000" target="_blank">💬 WhatsApp Us</a>
+    <a class="c-btn call-btn" href="tel:+918800000000">📞 Call: 1800-XXX-XXXX</a>
+    <a class="c-btn email-btn" href="mailto:support@railwire.co.in">✉️ Email Support</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 RailWire — A Service of RailTel Corporation of India Ltd.</p>
+  <p class="footer-railtel">A <span>Navratna</span> PSU under Ministry of Railways, Govt. of India</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="handleOverlayClick(event)">
+  <div class="modal" id="modalBox">
+    <div class="modal-header">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-plan-chip" id="modalChip">Basic Broadband — ₹399/month</div>
+      <h2>Register Your Connection</h2>
+      <p>Fill in your details. We'll call you within 2 hours to confirm.</p>
+    </div>
+
+    <div class="modal-body">
+      <!-- FORM -->
+      <div id="formSection">
+        <form id="regForm" onsubmit="handleSubmit(event)">
+          <input type="hidden" id="hiddenPlan">
+          <input type="hidden" id="hiddenType">
+
+          <div class="form-section-title">Personal Information</div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" placeholder="Ramesh" required>
+            </div>
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" placeholder="Sharma" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Mobile Number *</label>
+            <input type="tel" placeholder="+91 98765 43210" required>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" placeholder="ramesh@email.com" required>
+          </div>
+
+          <div class="form-section-title">Installation Address</div>
+
+          <div class="form-group">
+            <label>Flat / House / Building *</label>
+            <input type="text" placeholder="Flat 4B, Raj Apartments" required>
+          </div>
+
+          <div class="form-group">
+            <label>Street / Area / Locality *</label>
+            <input type="text" placeholder="Sector 12, Dwarka" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>City *</label>
+              <input type="text" placeholder="New Delhi" required>
+            </div>
+            <div class="form-group">
+              <label>PIN Code *</label>
+              <input type="text" placeholder="110075" maxlength="6" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>State *</label>
+            <select required>
+              <option value="">Select State</option>
+              <option>Delhi</option><option>Maharashtra</option><option>Karnataka</option>
+              <option>Uttar Pradesh</option><option>Tamil Nadu</option><option>Gujarat</option>
+              <option>Rajasthan</option><option>West Bengal</option><option>Telangana</option>
+              <option>Andhra Pradesh</option><option>Madhya Pradesh</option><option>Bihar</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Preferred Installation Date</label>
+            <input type="date" min="">
+          </div>
+
+          <!-- BUSINESS FIELDS -->
+          <div class="business-fields" id="bizFields">
+            <div class="form-section-title">Business Details</div>
+            <div class="form-group">
+              <label>Company / Business Name *</label>
+              <input type="text" placeholder="ABC Technologies Pvt. Ltd.">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>GST Number</label>
+                <input type="text" placeholder="22AAAAA0000A1Z5">
+              </div>
+              <div class="form-group">
+                <label>No. of Connections</label>
+                <select>
+                  <option>1–5</option><option>5–20</option><option>20–50</option><option>50+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Billing Preference</label>
+              <select>
+                <option>Monthly</option>
+                <option>Quarterly (5% discount)</option>
+                <option>Annual (15% discount)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-section-title">Additional Info</div>
+          <div class="form-group">
+            <label>Existing Connection? (for porting)</label>
+            <select>
+              <option value="">No, new connection</option>
+              <option>Yes — Airtel</option><option>Yes — Jio</option><option>Yes — BSNL</option>
+              <option>Yes — Other ISP</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>How did you hear about us?</label>
+            <select>
+              <option value="">Select...</option>
+              <option>Railway Station Signage</option>
+              <option>Friend / Family Referral</option>
+              <option>Google Search</option>
+              <option>Social Media</option>
+              <option>SMS / Email Campaign</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <button type="submit" class="submit-btn">🚄 Submit & Get Connected</button>
+        </form>
+      </div>
+
+      <!-- SUCCESS -->
+      <div class="success-screen" id="successScreen">
+        <div class="success-icon">✅</div>
+        <h2>Registration Successful!</h2>
+        <p>Thank you! Our RailWire team will call you on your registered mobile within <strong>2 hours</strong> to confirm installation details and payment.</p>
+        <div class="ref-box" id="refCode">Ref: RW-2025-0000</div>
+        <p style="font-size:0.78rem; color:var(--muted); margin-top:8px;">Please save this reference number for tracking your connection request.</p>
+        <button class="close-success" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function scrollSec(id) {
+    document.querySelector(id).scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function openModal(planName, price, type) {
+    document.getElementById('modalChip').textContent = planName + ' — ' + price;
+    document.getElementById('hiddenPlan').value = planName;
+    document.getElementById('hiddenType').value = type;
+
+    const biz = document.getElementById('bizFields');
+    if (type === 'business') {
+      biz.classList.add('show');
+    } else {
+      biz.classList.remove('show');
+    }
+
+    document.getElementById('formSection').style.display = '';
+    document.getElementById('successScreen').classList.remove('show');
+    document.getElementById('regForm').reset();
+    document.getElementById('modalOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+
+    // Set min date to today
+    const today = new Date().toISOString().split('T')[0];
+    document.querySelector('input[type=date]').min = today;
+  }
+
+  function closeModal() {
+    document.getElementById('modalOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function handleOverlayClick(e) {
+    if (e.target === document.getElementById('modalOverlay')) closeModal();
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const year = new Date().getFullYear();
+    const ref = 'RW-' + year + '-' + String(Math.floor(Math.random() * 9000) + 1000);
+    document.getElementById('refCode').textContent = 'Ref: ' + ref;
+    document.getElementById('formSection').style.display = 'none';
+    document.getElementById('successScreen').classList.add('show');
+  }
+
+  // Scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
