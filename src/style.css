@@ -715,6 +715,7 @@ nav.scrolled {
   display: flex;
   align-items: center;
   justify-content: center;
+  position: relative;
   animation: fadeUp .9s ease .1s both
 }
 
@@ -799,6 +800,322 @@ nav.scrolled {
 
   50% {
     transform: translateY(-12px)
+  }
+}
+
+/* ── Cycling icons inside hex-core ── */
+.hc-icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.5);
+  pointer-events: none;
+}
+
+/* Each icon takes a 2s slot in an 8s loop with pop effect */
+/* Icon 1: WiFi — 0%–25% */
+.hc-icon-1 {
+  animation: iconPop1 8s ease-in-out infinite;
+}
+
+/* Icon 2: Entertainment — 25%–50% */
+.hc-icon-2 {
+  animation: iconPop2 8s ease-in-out infinite;
+}
+
+/* Icon 3: Music — 50%–75% */
+.hc-icon-3 {
+  animation: iconPop3 8s ease-in-out infinite;
+}
+
+/* Icon 4: Gaming — 75%–100% */
+.hc-icon-4 {
+  animation: iconPop4 8s ease-in-out infinite;
+}
+
+@keyframes iconPop1 {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  5% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+
+  10% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  22% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  27% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+
+@keyframes iconPop2 {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  25% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  30% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+
+  35% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  47% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  52% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+
+@keyframes iconPop3 {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  50% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  55% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  72% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  77% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+
+@keyframes iconPop4 {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  75% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  80% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+
+  85% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  97% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+/* ── Hero bullet train tracks — all 4 trains ── */
+.hero-train-track {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Train 1: fast, bottom of visual */
+.htt-1 {
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 380px;
+  height: 40px;
+  opacity: 0.75;
+}
+
+.hta-1 {
+  animation: trainSlide1 5s linear infinite;
+}
+
+/* Train 2: medium speed, lower-middle */
+.htt-2 {
+  bottom: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+  height: 34px;
+  opacity: 0.55;
+}
+
+.hta-2 {
+  animation: trainSlide2 8s linear infinite;
+  animation-delay: -2s;
+}
+
+/* Train 3: slow large train, upper area */
+.htt-3 {
+  top: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 420px;
+  height: 46px;
+  opacity: 0.35;
+}
+
+.hta-3 {
+  animation: trainSlide3 11s linear infinite;
+  animation-delay: -5s;
+}
+
+/* Train 4: tiny express, very fast, mid-right */
+.htt-4 {
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 30px;
+  opacity: 0.45;
+}
+
+.hta-4 {
+  animation: trainSlide4 3.5s linear infinite;
+  animation-delay: -1s;
+}
+
+@keyframes trainSlide1 {
+  0% {
+    transform: translateX(-170px);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  88% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(420px);
+    opacity: 0;
+  }
+}
+
+@keyframes trainSlide2 {
+  0% {
+    transform: translateX(-130px);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  88% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(380px);
+    opacity: 0;
+  }
+}
+
+@keyframes trainSlide3 {
+  0% {
+    transform: translateX(-180px);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 0.7;
+  }
+
+  88% {
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translateX(460px);
+    opacity: 0;
+  }
+}
+
+@keyframes trainSlide4 {
+  0% {
+    transform: translateX(-110px);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(340px);
+    opacity: 0;
   }
 }
 
@@ -1333,7 +1650,10 @@ section {
   border-radius: 100px;
 }
 
-.qd-badge svg { fill: #fde68a; flex-shrink: 0 }
+.qd-badge svg {
+  fill: #fde68a;
+  flex-shrink: 0
+}
 
 .qd-save-chip {
   font-size: .68rem;
@@ -1362,7 +1682,10 @@ section {
 }
 
 /* Left: speed + name */
-.qd-left { flex-shrink: 0; min-width: 160px }
+.qd-left {
+  flex-shrink: 0;
+  min-width: 160px
+}
 
 .qd-speed-block {
   display: flex;
@@ -1410,7 +1733,11 @@ section {
   color: var(--sub);
   font-weight: 500;
 }
-.qd-validity-row svg { stroke: #059669; flex-shrink: 0 }
+
+.qd-validity-row svg {
+  stroke: #059669;
+  flex-shrink: 0
+}
 
 /* Center: features */
 .qd-feats {
@@ -1427,7 +1754,13 @@ section {
   font-size: .82rem;
   color: var(--text);
 }
-.qd-feat svg { width: 15px; height: 15px; stroke: #059669; flex-shrink: 0 }
+
+.qd-feat svg {
+  width: 15px;
+  height: 15px;
+  stroke: #059669;
+  flex-shrink: 0
+}
 
 /* Right: price + CTA */
 .qd-right {
@@ -1444,7 +1777,11 @@ section {
   margin-bottom: 2px;
 }
 
-.qd-sym { font-size: 1.1rem; font-weight: 700; color: var(--black) }
+.qd-sym {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--black)
+}
 
 .qd-num {
   font-size: 2.8rem;
@@ -1454,7 +1791,11 @@ section {
   letter-spacing: -1.5px;
 }
 
-.qd-price-sub { font-size: .7rem; color: var(--sub); margin-bottom: 6px }
+.qd-price-sub {
+  font-size: .7rem;
+  color: var(--sub);
+  margin-bottom: 6px
+}
 
 .qd-effective {
   display: inline-flex;
@@ -1469,9 +1810,17 @@ section {
   border-radius: 100px;
   margin-bottom: 4px;
 }
-.qd-effective svg { stroke: #059669; flex-shrink: 0 }
 
-.qd-gst { font-size: .63rem; color: #94a3b8; margin-bottom: 14px }
+.qd-effective svg {
+  stroke: #059669;
+  flex-shrink: 0
+}
+
+.qd-gst {
+  font-size: .63rem;
+  color: #94a3b8;
+  margin-bottom: 14px
+}
 
 .qd-cta-btn {
   display: inline-flex;
@@ -1500,20 +1849,55 @@ section {
 
 /* Mobile: stack vertically */
 @media(max-width: 900px) {
-  .quarterly-deal-wrap { padding: 0 24px }
-  .qd-divider          { display: none }
-  .qd-inner            { flex-direction: column; align-items: flex-start; gap: 18px; padding: 16px 20px 20px }
-  .qd-right            { width: 100%; text-align: left }
-  .qd-cta-btn          { max-width: 280px }
-  .qd-price-main       { justify-content: flex-start }
+  .quarterly-deal-wrap {
+    padding: 0 24px
+  }
+
+  .qd-divider {
+    display: none
+  }
+
+  .qd-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 16px 20px 20px
+  }
+
+  .qd-right {
+    width: 100%;
+    text-align: left
+  }
+
+  .qd-cta-btn {
+    max-width: 280px
+  }
+
+  .qd-price-main {
+    justify-content: flex-start
+  }
 }
 
 @media(max-width: 480px) {
-  .quarterly-deal-wrap { padding: 0 16px }
-  .qd-mbps             { font-size: 2.6rem }
-  .qd-num              { font-size: 2.4rem }
-  .qd-badge-row        { padding: 12px 16px 0 }
-  .qd-inner            { padding: 14px 16px 18px }
+  .quarterly-deal-wrap {
+    padding: 0 16px
+  }
+
+  .qd-mbps {
+    font-size: 2.6rem
+  }
+
+  .qd-num {
+    font-size: 2.4rem
+  }
+
+  .qd-badge-row {
+    padding: 12px 16px 0
+  }
+
+  .qd-inner {
+    padding: 14px 16px 18px
+  }
 }
 
 
@@ -2810,7 +3194,211 @@ footer {
     display: none
   }
 
-  /* Hero heading — smaller on mobile */
+  /* ── Mobile hero train track ── */
+  .mob-train-track {
+    width: 100%;
+    max-width: 280px;
+    height: 30px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 6px;
+    opacity: 0.75;
+  }
+
+  .mob-train-anim {
+    animation: mobTrainSlide 4.5s linear infinite;
+    display: inline-block;
+  }
+
+  @keyframes mobTrainSlide {
+    0% {
+      transform: translateX(-130px);
+      opacity: 0;
+    }
+
+    10% {
+      opacity: 1;
+    }
+
+    85% {
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateX(300px);
+      opacity: 0;
+    }
+  }
+
+  /* ── Make mob-core relative so icons stack correctly ── */
+  .mob-core {
+    position: relative;
+    overflow: visible;
+  }
+
+  /* Slightly smaller icon animations on mobile */
+  .hc-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  }
+
+  /* Override iconPop keyframes for mobile with combined translate+scale */
+  .hc-icon-1 {
+    animation: mobIconPop1 8s ease-in-out infinite;
+  }
+
+  .hc-icon-2 {
+    animation: mobIconPop2 8s ease-in-out infinite;
+  }
+
+  .hc-icon-3 {
+    animation: mobIconPop3 8s ease-in-out infinite;
+  }
+
+  .hc-icon-4 {
+    animation: mobIconPop4 8s ease-in-out infinite;
+  }
+
+  @keyframes mobIconPop1 {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    5% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    10% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    22% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    27% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+  }
+
+  @keyframes mobIconPop2 {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    25% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    30% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    35% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    47% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    52% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+  }
+
+  @keyframes mobIconPop3 {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    50% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    55% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    60% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    72% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    77% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+  }
+
+  @keyframes mobIconPop4 {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    75% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+
+    80% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    85% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    97% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+  }
+
+  /* ── Hero heading — smaller on mobile */
   .hero h1 {
     font-size: clamp(1.9rem, 7.5vw, 3rem);
     letter-spacing: -1px

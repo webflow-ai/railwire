@@ -2,1198 +2,1995 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MaX Network Agra — Powered by RailWire | High-Speed Fiber Broadband</title>
-    <meta name="description"
-        content="MaX Network powered by RailWire brings high-speed fiber broadband to Agra. Best internet plans starting ₹399/month. Free installation across Taj Ganj, Civil Lines, Sikandra, Bodla & all of Agra. 24/7 support.">
-    <meta name="keywords"
-        content="MaX Network Agra, RailWire Agra, broadband Agra, fiber internet Agra, high speed internet Agra, RailTel Agra">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/src/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaX Network Agra — Powered by RailWire | High-Speed Fiber Broadband</title>
+  <meta name="description"
+    content="MaX Network powered by RailWire brings high-speed fiber broadband to Agra. Best internet plans starting ₹399/month. Free installation across Taj Ganj, Civil Lines, Sikandra, Bodla & all of Agra. 24/7 support.">
+  <meta name="keywords"
+    content="MaX Network Agra, RailWire Agra, broadband Agra, fiber internet Agra, high speed internet Agra, RailTel Agra">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
 </head>
 
 <body>
 
-    <!-- ========== NAVBAR ========== -->
-    <nav id="navbar">
-        <!-- INLINE LOGO — renders everywhere, no font dependency -->
-        <a class="logo-wrap" href="#" id="brandLogo">
-            <div class="logo-icon-wrap">
-                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <polygon points="18,2 30,8 30,22 18,28 6,22 6,8" fill="rgba(41,171,226,0.12)" stroke="#29ABE2"
-                        stroke-width="1.8" />
-                    <circle cx="18" cy="16" r="3" fill="#29ABE2" />
-                    <path d="M13 11.5 Q18 8 23 11.5" stroke="#29ABE2" stroke-width="1.8" stroke-linecap="round"
-                        fill="none" />
-                    <path d="M9.5 7.5 Q18 2.5 26.5 7.5" stroke="#29ABE2" stroke-width="1.4" stroke-linecap="round"
-                        fill="none" opacity="0.45" />
-                    <line x1="12" y1="22" x2="24" y2="22" stroke="rgba(41,171,226,0.3)" stroke-width="1.2"
-                        stroke-linecap="round" />
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <!-- INLINE LOGO — renders everywhere, no font dependency -->
+    <a class="logo-wrap" href="#" id="brandLogo">
+      <div class="logo-icon-wrap">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="18,2 30,8 30,22 18,28 6,22 6,8" fill="rgba(41,171,226,0.12)" stroke="#29ABE2"
+            stroke-width="1.8" />
+          <circle cx="18" cy="16" r="3" fill="#29ABE2" />
+          <path d="M13 11.5 Q18 8 23 11.5" stroke="#29ABE2" stroke-width="1.8" stroke-linecap="round" fill="none" />
+          <path d="M9.5 7.5 Q18 2.5 26.5 7.5" stroke="#29ABE2" stroke-width="1.4" stroke-linecap="round" fill="none"
+            opacity="0.45" />
+          <line x1="12" y1="22" x2="24" y2="22" stroke="rgba(41,171,226,0.3)" stroke-width="1.2"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+      <div class="logo-text-wrap">
+        <div class="logo-max">Ma<span>X</span> <span class="logo-network">Network</span></div>
+        <div class="logo-powered">powered by <span>RailWire</span></div>
+      </div>
+      <!-- RailWire logo pill right beside brand name -->
+      <div class="nav-rw-wrap">
+        <img src="/railwire-logo.png" alt="RailWire" class="nav-rw-logo">
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#features">Why MaX</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#operators" class="nav-op-link">Partner with Us</a></li>
+      <li><a href="#contact">Support</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <span class="nav-city-badge">📍 Agra, UP</span>
+      <button class="nav-cta" id="navCtaBtn">Get Connected</button>
+    </div>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <!-- RailWire logo in mobile menu header -->
+    <div class="mob-menu-brand">
+      <img src="/railwire-logo.png" alt="RailWire — RailTel's Home Internet" class="mob-railwire-logo">
+      <span class="mob-city-tag">📍 Serving Agra, Uttar Pradesh</span>
+    </div>
+    <ul>
+      <li><a href="#plans" class="mobile-link">Plans & Pricing</a></li>
+      <li><a href="#features" class="mobile-link">Why MaX Network</a></li>
+      <li><a href="#how" class="mobile-link">How It Works</a></li>
+      <li><a href="#operators" class="mobile-link mob-op-link">🤝 Partner with Us</a></li>
+      <li><a href="#contact" class="mobile-link">Support</a></li>
+    </ul>
+    <div class="mob-cta-row">
+      <button class="btn-blue-full mobile-link" id="mobileCta">🚀 Get Connected in Agra</button>
+    </div>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow g1"></div>
+      <div class="hero-glow g2"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Now Live in Agra &amp; surrounding areas · Powered by RailWire
+        </div>
+        <!-- Mobile-only compact visual (hidden on desktop) -->
+        <div class="hero-visual-mob" aria-hidden="true">
+          <!-- Cycling icon hub for mobile -->
+          <div class="mob-hex-wrap">
+            <div class="mob-ring mr3"></div>
+            <div class="mob-ring mr2"></div>
+            <div class="mob-ring mr1"></div>
+            <div class="mob-core" style="position:relative;">
+              <!-- WiFi -->
+              <div class="hc-icon hc-icon-1">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                  <line x1="12" y1="20" x2="12.01" y2="20" />
                 </svg>
+              </div>
+              <!-- Entertainment -->
+              <div class="hc-icon hc-icon-2">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="2.18" />
+                  <line x1="7" y1="2" x2="7" y2="22" />
+                  <line x1="17" y1="2" x2="17" y2="22" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <line x1="2" y1="7" x2="7" y2="7" />
+                  <line x1="2" y1="17" x2="7" y2="17" />
+                  <line x1="17" y1="17" x2="22" y2="17" />
+                  <line x1="17" y1="7" x2="22" y2="7" />
+                </svg>
+              </div>
+              <!-- Music -->
+              <div class="hc-icon hc-icon-3">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18V5l12-2v13" />
+                  <circle cx="6" cy="18" r="3" />
+                  <circle cx="18" cy="16" r="3" />
+                </svg>
+              </div>
+              <!-- Gaming -->
+              <div class="hc-icon hc-icon-4">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="6" y1="12" x2="10" y2="12" />
+                  <line x1="8" y1="10" x2="8" y2="14" />
+                  <line x1="15" y1="13" x2="15.01" y2="13" />
+                  <line x1="18" y1="11" x2="18.01" y2="11" />
+                  <rect x="2" y="6" width="20" height="12" rx="2" />
+                </svg>
+              </div>
             </div>
-            <div class="logo-text-wrap">
-                <div class="logo-max">Ma<span>X</span> <span class="logo-network">Network</span></div>
-                <div class="logo-powered">powered by <span>RailWire</span></div>
+          </div>
+          <!-- Mini sliding train underneath -->
+          <div class="mob-train-track">
+            <div class="mob-train-anim">
+              <!-- Mini Shinkansen -->
+              <svg width="120" height="28" viewBox="0 0 120 28" fill="none">
+                <rect x="8" y="4" width="82" height="14" rx="3" fill="rgba(255,255,255,0.16)" />
+                <path d="M90 4 Q108 11 90 18 Z" fill="rgba(255,255,255,0.16)" />
+                <rect x="8" y="7" width="86" height="3" fill="rgba(41,171,226,0.5)" />
+                <rect x="11" y="8" width="6" height="4" rx="1" fill="rgba(41,171,226,0.5)" />
+                <rect x="21" y="8" width="6" height="4" rx="1" fill="rgba(41,171,226,0.5)" />
+                <rect x="31" y="8" width="6" height="4" rx="1" fill="rgba(41,171,226,0.5)" />
+                <rect x="41" y="8" width="6" height="4" rx="1" fill="rgba(41,171,226,0.5)" />
+                <rect x="51" y="8" width="6" height="4" rx="1" fill="rgba(41,171,226,0.5)" />
+                <rect x="61" y="8" width="6" height="4" rx="1" fill="rgba(41,171,226,0.5)" />
+                <circle cx="14" cy="22" r="2.2" fill="rgba(41,171,226,0.4)" />
+                <circle cx="26" cy="22" r="2.2" fill="rgba(41,171,226,0.4)" />
+                <circle cx="38" cy="22" r="2.2" fill="rgba(41,171,226,0.4)" />
+                <circle cx="50" cy="22" r="2.2" fill="rgba(41,171,226,0.4)" />
+                <line x1="0" y1="25" x2="120" y2="25" stroke="rgba(41,171,226,0.2)" stroke-width="1" />
+                <line x1="98" y1="7" x2="118" y2="7" stroke="rgba(255,255,255,0.28)" stroke-width="1"
+                  stroke-linecap="round" />
+                <line x1="100" y1="10" x2="120" y2="10" stroke="rgba(255,255,255,0.15)" stroke-width="0.8"
+                  stroke-linecap="round" />
+              </svg>
             </div>
-            <!-- RailWire logo pill right beside brand name -->
-            <div class="nav-rw-wrap">
-                <img src="/railwire-logo.png" alt="RailWire" class="nav-rw-logo">
-            </div>
-        </a>
+          </div>
+          <img src="/railwire-logo.png" alt="RailWire" class="hero-mob-rw-logo">
+        </div>
+        <h1>Agra's Fastest<br><em>Home Internet</em><br>is Here.</h1>
+        <p>MaX Network powered by RailWire brings lightning-fast fiber broadband to every corner of Agra — from
+          Taj Ganj to Sikandra. Truly unlimited, genuinely reliable.</p>
 
-        <ul class="nav-links">
-            <li><a href="#plans">Plans</a></li>
-            <li><a href="#features">Why MaX</a></li>
-            <li><a href="#how">How It Works</a></li>
-            <li><a href="#operators" class="nav-op-link">Partner with Us</a></li>
-            <li><a href="#contact">Support</a></li>
-        </ul>
-
-        <div class="nav-right">
-            <span class="nav-city-badge">📍 Agra, UP</span>
-            <button class="nav-cta" id="navCtaBtn">Get Connected</button>
+        <div class="hero-areas">
+          <span class="area-chip">Taj Ganj</span>
+          <span class="area-chip">Civil Lines</span>
+          <span class="area-chip">Sikandra</span>
+          <span class="area-chip">Bodla</span>
+          <span class="area-chip">Fatehabad</span>
+          <span class="area-chip">Kamla Nagar</span>
+          <span class="area-chip">Shahganj</span>
+          <span class="area-chip">+ More</span>
         </div>
 
-        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
-            <span></span><span></span><span></span>
-        </button>
-    </nav>
-
-    <!-- MOBILE MENU -->
-    <div class="mobile-menu" id="mobileMenu">
-        <!-- RailWire logo in mobile menu header -->
-        <div class="mob-menu-brand">
-            <img src="/railwire-logo.png" alt="RailWire — RailTel's Home Internet" class="mob-railwire-logo">
-            <span class="mob-city-tag">📍 Serving Agra, Uttar Pradesh</span>
-        </div>
-        <ul>
-            <li><a href="#plans" class="mobile-link">Plans & Pricing</a></li>
-            <li><a href="#features" class="mobile-link">Why MaX Network</a></li>
-            <li><a href="#how" class="mobile-link">How It Works</a></li>
-            <li><a href="#operators" class="mobile-link mob-op-link">🤝 Partner with Us</a></li>
-            <li><a href="#contact" class="mobile-link">Support</a></li>
-        </ul>
-        <div class="mob-cta-row">
-            <button class="btn-blue-full mobile-link" id="mobileCta">🚀 Get Connected in Agra</button>
-        </div>
-    </div>
-
-    <!-- ========== HERO ========== -->
-    <section class="hero">
-        <div class="hero-bg">
-            <div class="hero-grid"></div>
-            <div class="hero-glow g1"></div>
-            <div class="hero-glow g2"></div>
+        <div class="hero-actions">
+          <button class="btn-blue" id="heroBrowseBtn">View Plans for Agra</button>
+          <button class="btn-outline" id="heroHowBtn">How It Works</button>
         </div>
 
-        <div class="hero-inner">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span class="badge-dot"></span>
-                    Now Live in Agra &amp; surrounding areas · Powered by RailWire
-                </div>
-                <!-- Mobile-only compact visual (hidden on desktop) -->
-                <div class="hero-visual-mob" aria-hidden="true">
-                    <div class="mob-hex-wrap">
-                        <div class="mob-ring mr3"></div>
-                        <div class="mob-ring mr2"></div>
-                        <div class="mob-ring mr1"></div>
-                        <div class="mob-core">
-                            <svg width="44" height="44" viewBox="0 0 72 72" fill="none">
-                                <circle cx="36" cy="52" r="5" fill="white" opacity="0.9" />
-                                <path d="M24 40 Q36 32 48 40" stroke="white" stroke-width="3.5" stroke-linecap="round"
-                                    fill="none" opacity="0.85" />
-                                <path d="M14 28 Q36 16 58 28" stroke="white" stroke-width="3" stroke-linecap="round"
-                                    fill="none" opacity="0.55" />
-                                <path d="M6 18 Q36 2 66 18" stroke="white" stroke-width="2.5" stroke-linecap="round"
-                                    fill="none" opacity="0.28" />
-                            </svg>
-                        </div>
-                    </div>
-                    <img src="/railwire-logo.png" alt="RailWire" class="hero-mob-rw-logo">
-                </div>
-                <h1>Agra's Fastest<br><em>Home Internet</em><br>is Here.</h1>
-                <p>MaX Network powered by RailWire brings lightning-fast fiber broadband to every corner of Agra — from
-                    Taj Ganj to Sikandra. Truly unlimited, genuinely reliable.</p>
-
-                <div class="hero-areas">
-                    <span class="area-chip">Taj Ganj</span>
-                    <span class="area-chip">Civil Lines</span>
-                    <span class="area-chip">Sikandra</span>
-                    <span class="area-chip">Bodla</span>
-                    <span class="area-chip">Fatehabad</span>
-                    <span class="area-chip">Kamla Nagar</span>
-                    <span class="area-chip">Shahganj</span>
-                    <span class="area-chip">+ More</span>
-                </div>
-
-                <div class="hero-actions">
-                    <button class="btn-blue" id="heroBrowseBtn">View Plans for Agra</button>
-                    <button class="btn-outline" id="heroHowBtn">How It Works</button>
-                </div>
-
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="stat-num">50+<span class="stat-unit"></span></div>
-                        <div class="stat-label">Agra Areas</div>
-                    </div>
-                    <div class="stat-div"></div>
-                    <div class="stat-item">
-                        <div class="stat-num">99.9<span class="stat-unit">%</span></div>
-                        <div class="stat-label">Uptime SLA</div>
-                    </div>
-                    <div class="stat-div"></div>
-                    <div class="stat-item">
-                        <div class="stat-num">1<span class="stat-unit">Gbps</span></div>
-                        <div class="stat-label">Max Speed</div>
-                    </div>
-                    <div class="stat-div"></div>
-                    <div class="stat-item">
-                        <div class="stat-num">48<span class="stat-unit">hr</span></div>
-                        <div class="stat-label">Installation</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-visual" aria-hidden="true">
-                <div class="hex-wrap">
-                    <div class="hex-ring hr4"></div>
-                    <div class="hex-ring hr3"></div>
-                    <div class="hex-ring hr2"></div>
-                    <div class="hex-ring hr1"></div>
-                    <div class="hex-core">
-                        <!-- Inline RailWire equivalent signal icon -->
-                        <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="36" cy="52" r="5" fill="white" opacity="0.9" />
-                            <path d="M24 40 Q36 32 48 40" stroke="white" stroke-width="3.5" stroke-linecap="round"
-                                fill="none" opacity="0.85" />
-                            <path d="M16 30 Q36 18 56 30" stroke="white" stroke-width="3" stroke-linecap="round"
-                                fill="none" opacity="0.6" />
-                            <path d="M8 20 Q36 4 64 20" stroke="white" stroke-width="2.5" stroke-linecap="round"
-                                fill="none" opacity="0.35" />
-                        </svg>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== TRUST BAR ========== -->
-    <div class="trust-bar">
-        <div class="trust-inner">
-            <div class="trust-item"><span class="ti-check">✓</span> Free Installation in Agra</div>
-            <div class="trust-sep">·</div>
-            <div class="trust-item"><span class="ti-check">✓</span> No Hidden Charges</div>
-            <div class="trust-sep">·</div>
-            <div class="trust-item"><span class="ti-check">✓</span> True Unlimited Data</div>
-            <div class="trust-sep">·</div>
-            <div class="trust-item"><span class="ti-check">✓</span> Govt. of India Backed</div>
-            <div class="trust-sep">·</div>
-            <div class="trust-item"><span class="ti-check">✓</span> 48-Hour Installation</div>
-            <div class="trust-sep">·</div>
-            <div class="trust-item"><span class="ti-check">✓</span> GST Invoice Available</div>
-        </div>
-    </div>
-
-    <!-- ========== PLANS ========== -->
-    <section class="plans-section" id="plans">
-
-      <div class="plans-hdr">
-        <div class="section-eyebrow">Agra Plans &amp; Pricing</div>
-        <h2 class="section-title">Choose Your <span>RailWire Plan</span></h2>
-        <p class="section-sub">Official RailWire plans · Free installation in Agra · Prices exclude 18% GST</p>
-
-        <!-- Filter tabs -->
-        <div class="plan-tabs" id="planTabs" role="tablist">
-          <button class="plan-tab active" data-filter="all" role="tab">All Plans</button>
-          <button class="plan-tab" data-filter="unlimited" role="tab">Unlimited</button>
-          <button class="plan-tab" data-filter="50" role="tab">50 Mbps</button>
-          <button class="plan-tab" data-filter="75plus" role="tab">75+ Mbps</button>
-          <button class="plan-tab" data-filter="quarterly" role="tab">3-Month Deals</button>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">50+<span class="stat-unit"></span></div>
+            <div class="stat-label">Agra Areas</div>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat-item">
+            <div class="stat-num">99.9<span class="stat-unit">%</span></div>
+            <div class="stat-label">Uptime SLA</div>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat-item">
+            <div class="stat-num">1<span class="stat-unit">Gbps</span></div>
+            <div class="stat-label">Max Speed</div>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat-item">
+            <div class="stat-num">48<span class="stat-unit">hr</span></div>
+            <div class="stat-label">Installation</div>
+          </div>
         </div>
       </div>
 
-      <!-- Cards row -->
-      <div class="plans-overflow-wrap">
-        <div class="plans-row" id="plansRow">
-
-          <!-- ───── STARTER ₹199 ───── -->
-          <div class="pcard" data-filter="all" id="pcard-1"
-               data-plan="Starter 30Mbps (ID:800278)" data-price="Rs199/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#7c3aed">
-              <span class="pcard-id-chip">ID 800278</span>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">30</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  1000 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hex-wrap">
+          <div class="hex-ring hr4"></div>
+          <div class="hex-ring hr3"></div>
+          <div class="hex-ring hr2"></div>
+          <div class="hex-ring hr1"></div>
+          <div class="hex-core">
+            <!-- Cycling icons: WiFi → Entertainment → Music → Gaming -->
+            <!-- Icon 1: WiFi -->
+            <div class="hc-icon hc-icon-1">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
             </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">199</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;235 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  30 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  2 Mbps after FUP
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  24/7 support
-                </li>
-              </ul>
-              <button class="pcard-btn" id="pcBtn1">Get This Plan</button>
+            <!-- Icon 2: Entertainment / Cinema -->
+            <div class="hc-icon hc-icon-2">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18" />
+                <line x1="7" y1="2" x2="7" y2="22" />
+                <line x1="17" y1="2" x2="17" y2="22" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <line x1="2" y1="7" x2="7" y2="7" />
+                <line x1="2" y1="17" x2="7" y2="17" />
+                <line x1="17" y1="17" x2="22" y2="17" />
+                <line x1="17" y1="7" x2="22" y2="7" />
+              </svg>
             </div>
-          </div>
-
-          <!-- ───── BASIC 50 ₹249 ───── -->
-          <div class="pcard" data-filter="50" id="pcard-2"
-               data-plan="Basic 50Mbps (ID:800279)" data-price="Rs249/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#0ea5e9">
-              <span class="pcard-id-chip">ID 800279</span>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">50</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  1000 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
+            <!-- Icon 3: Music -->
+            <div class="hc-icon hc-icon-3">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
             </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">249</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;294 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  50 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  2 Mbps after FUP
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  24/7 support
-                </li>
-              </ul>
-              <button class="pcard-btn" id="pcBtn2">Get This Plan</button>
+            <!-- Icon 4: Gaming -->
+            <div class="hc-icon hc-icon-4">
+              <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="6" y1="12" x2="10" y2="12" />
+                <line x1="8" y1="10" x2="8" y2="14" />
+                <line x1="15" y1="13" x2="15.01" y2="13" />
+                <line x1="18" y1="11" x2="18.01" y2="11" />
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+              </svg>
             </div>
           </div>
-
-          <!-- ───── UNLIMITED 20 ₹299 ───── -->
-          <div class="pcard" data-filter="unlimited" id="pcard-3"
-               data-plan="Unlimited 20Mbps (ID:10782)" data-price="Rs299/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#10b981">
-              <span class="pcard-id-chip">ID 10782</span>
-              <div class="pcard-badge-abs">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                Unlimited
-              </div>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">20</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                  No FUP Cap
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
-            </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">299</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;353 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  20 Mbps &mdash; truly unlimited
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  No FUP, no throttling
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Best for WFH &amp; streaming
-                </li>
-              </ul>
-              <button class="pcard-btn" id="pcBtn3">Get This Plan</button>
-            </div>
-          </div>
-
-          <!-- ───── FAST 75 ₹349 ───── -->
-          <div class="pcard" data-filter="75plus" id="pcard-4"
-               data-plan="Fast 75Mbps (ID:800280)" data-price="Rs349/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#29ABE2">
-              <span class="pcard-id-chip">ID 800280</span>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">75</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  1000 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
-            </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">349</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;412 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  75 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  5 Mbps after FUP
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  24/7 support
-                </li>
-              </ul>
-              <button class="pcard-btn" id="pcBtn4">Get This Plan</button>
-            </div>
-          </div>
-
-          <!-- ───── GREETING 100 ₹349 ───── -->
-          <div class="pcard" data-filter="75plus" id="pcard-5"
-               data-plan="Greeting 100Mbps/5000GB (ID:800099)" data-price="Rs349/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#f59e0b">
-              <span class="pcard-id-chip">ID 800099</span>
-              <div class="pcard-badge-abs greeting-abs">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
-                Greeting
-              </div>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">100</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  5000 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
-            </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">349</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;412 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  100 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  5000 GB (1000 GB &times; 5)
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  10 Mbps after FUP
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Best value at 100 Mbps
-                </li>
-              </ul>
-              <button class="pcard-btn pcard-btn-amber" id="pcBtn5">Get This Plan</button>
-            </div>
-          </div>
-
-          <!-- ───── STANDARD 50 ₹399 POPULAR ───── -->
-          <div class="pcard pcard-popular" data-filter="50" id="pcard-6"
-               data-plan="Standard 50Mbps/3072GB (ID:11458)" data-price="Rs399/mo+GST" data-type="home">
-            <div class="pcard-popular-ribbon">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              Most Popular in Agra
-            </div>
-            <div class="pcard-head" style="--cc:#29ABE2">
-              <span class="pcard-id-chip">ID 11458</span>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">50</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  3072 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
-            </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">399</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;471 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  50 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  3072 GB &mdash; 3&times; more data
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  24/7 phone &amp; chat support
-                </li>
-              </ul>
-              <button class="pcard-btn pcard-btn-filled" id="pcBtn6">Get This Plan</button>
-            </div>
-          </div>
-
-          <!-- ───── POWER 100 ₹449 ───── -->
-          <div class="pcard" data-filter="75plus" id="pcard-7"
-               data-plan="Power 100Mbps/1500GB (ID:800281)" data-price="Rs449/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#0077B6">
-              <span class="pcard-id-chip">ID 800281</span>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">100</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  1500 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
-            </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">449</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;530 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  100 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  5 Mbps after FUP
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  24/7 support
-                </li>
-              </ul>
-              <button class="pcard-btn" id="pcBtn7">Get This Plan</button>
-            </div>
-          </div>
-
-          <!-- ───── ULTRA 100 ₹699 ───── -->
-          <div class="pcard" data-filter="75plus" id="pcard-8"
-               data-plan="Ultra 100Mbps/3072GB (ID:11470)" data-price="Rs699/mo+GST" data-type="home">
-            <div class="pcard-head" style="--cc:#1e293b">
-              <span class="pcard-id-chip">ID 11470</span>
-              <div class="pcard-badge-abs">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                Premium
-              </div>
-              <div class="pcard-speed-wrap">
-                <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="pcard-mbps">100</span>
-                <span class="pcard-mbps-unit">Mbps</span>
-              </div>
-              <div class="pcard-data-row">
-                <span class="pcard-data-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-                  3072 GB
-                </span>
-                <span class="pcard-validity-chip">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  30 Days
-                </span>
-              </div>
-            </div>
-            <div class="pcard-body">
-              <div class="pcard-price-row">
-                <span class="pcard-sym">&#8377;</span><span class="pcard-num">699</span><span class="pcard-mo">/mo</span>
-              </div>
-              <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;825 billed</p>
-              <ul class="pcard-feats">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  100 Mbps peak speed
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  10 Mbps after FUP
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Free Agra installation
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  Priority 24/7 support
-                </li>
-              </ul>
-              <button class="pcard-btn" id="pcBtn8">Get This Plan</button>
-            </div>
-          </div>
-
-
-
-        </div><!-- /plans-row -->
-      </div><!-- /overflow-wrap -->
-
-      <!-- ═══════ FEATURED DEAL — 3-MONTH QUARTERLY PLAN ═══════ -->
-      <div class="quarterly-deal-wrap" id="quarterlyDeal">
-        <div class="quarterly-deal-card" id="qDealCard">
-
-          <!-- Left accent bar -->
-          <div class="qd-accent"></div>
-
-          <!-- Badge above -->
-          <div class="qd-badge-row">
-            <span class="qd-badge">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              Limited Time Offer
-            </span>
-            <span class="qd-save-chip">Save on 3-Month Bundle</span>
-          </div>
-
-          <!-- Main content row -->
-          <div class="qd-inner">
-
-            <!-- Left: speed + plan name -->
-            <div class="qd-left">
-              <div class="qd-speed-block">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="qd-wifi-icon"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-                <span class="qd-mbps">50</span>
-                <span class="qd-mbps-unit">Mbps</span>
-              </div>
-              <div class="qd-plan-label">Quarterly Broadband</div>
-              <div class="qd-validity-row">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                90 Days Validity &nbsp;&middot;&nbsp; 3 Months, No Renewals
-              </div>
-            </div>
-
-            <!-- Divider -->
-            <div class="qd-divider"></div>
-
-            <!-- Center: features -->
-            <div class="qd-feats">
-              <div class="qd-feat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                50 Mbps peak download speed
-              </div>
-              <div class="qd-feat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                No monthly renewal hassle
-              </div>
-              <div class="qd-feat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                Free Agra installation included
-              </div>
-              <div class="qd-feat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                24/7 priority support
-              </div>
-            </div>
-
-            <!-- Divider -->
-            <div class="qd-divider"></div>
-
-            <!-- Right: price + CTA -->
-            <div class="qd-right">
-              <div class="qd-price-main">
-                <span class="qd-sym">&#8377;</span>
-                <span class="qd-num">1,500</span>
-              </div>
-              <div class="qd-price-sub">for 3 months &nbsp;&middot;&nbsp; excl. GST</div>
-              <div class="qd-effective">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="11" height="11"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-                &#8377;500/mo effective
-              </div>
-              <div class="qd-gst">&#8377;1,770 billed incl. GST (18%)</div>
-              <button class="qd-cta-btn"
-                      data-plan="Quarterly 50Mbps 90 Days"
-                      data-price="Rs1500/3months+GST"
-                      data-type="home"
-                      id="qDealBtn">
-                Get This Deal
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </button>
-            </div>
-
-          </div><!-- /qd-inner -->
-        </div><!-- /quarterly-deal-card -->
-      </div><!-- /quarterly-deal-wrap -->
-
-
-      <p class="plans-gst-note">
-        <svg style="width:13px;height:13px;vertical-align:middle;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        Prices exclude 18% GST. Package IDs are official RailWire identifiers. Plans subject to availability in your Agra locality.
-      </p>
-    </section>
-
-    <!-- ========== WHY MAX ========== -->
-    <section id="features" class="features-section">
-        <div class="section-eyebrow">Why Choose MaX in Agra</div>
-        <h2 class="section-title">The <span>MaX Network</span> Advantage</h2>
-        <p class="section-sub">Agra's most trusted broadband — powered by RailTel's fiber running along the railway
-            backbone through the city.</p>
-
-        <div class="feats-grid">
-            <div class="feat-card reveal">
-                <div class="feat-icon">🚄</div>
-                <h3>Railway-Grade Fiber</h3>
-                <p>Our fiber runs along the Indian Railways OFC corridor through Agra — the most resilient backbone in
-                    the country.</p>
-            </div>
-            <div class="feat-card reveal">
-                <div class="feat-icon">🔒</div>
-                <h3>Enterprise Security</h3>
-                <p>WPA3 encryption and government-grade firewall protection. Your Agra connection is always safe and
-                    private.</p>
-            </div>
-            <div class="feat-card reveal">
-                <div class="feat-icon">♾️</div>
-                <h3>True Unlimited Data</h3>
-                <p>No FUP, no throttling, no data caps. Stream, game, work from home without ever worrying about limits.
-                </p>
-            </div>
-            <div class="feat-card reveal">
-                <div class="feat-icon">🛠️</div>
-                <h3>Free Installation</h3>
-                <p>Certified technicians visit your Agra address within 48 hours — full setup at zero extra cost.</p>
-            </div>
-            <div class="feat-card reveal">
-                <div class="feat-icon">📞</div>
-                <h3>Local 24/7 Support</h3>
-                <p>Agra-based support team available via call, WhatsApp or email round the clock — no IVR, real people.
-                </p>
-            </div>
-            <div class="feat-card reveal">
-                <div class="feat-icon">🧾</div>
-                <h3>GST-Ready Billing</h3>
-                <p>Proper GST invoices on every plan — ideal for home offices, shops, and businesses across Agra.</p>
-            </div>
         </div>
-    </section>
 
-    <!-- ========== HOW IT WORKS ========== -->
-    <section id="how" class="hiw-section">
-        <div class="section-eyebrow light">Getting Connected in Agra</div>
-        <h2 class="section-title light">Go Live in <span>4 Easy Steps</span></h2>
-        <p class="section-sub light-sub">From sign-up to surfing — we make it seamless.</p>
-
-        <div class="steps-wrap">
-            <div class="step-card reveal">
-                <div class="step-num">01</div>
-                <h3>Choose Your Plan</h3>
-                <p>Pick the speed that fits your budget. No lock-in, no surprises.</p>
-            </div>
-            <div class="step-arrow">→</div>
-            <div class="step-card reveal">
-                <div class="step-num">02</div>
-                <h3>Submit Your Details</h3>
-                <p>Fill in your Agra address and preferred installation date in our quick form.</p>
-            </div>
-            <div class="step-arrow">→</div>
-            <div class="step-card reveal">
-                <div class="step-num">03</div>
-                <h3>We Call You Back</h3>
-                <p>Our Agra team calls within 2 hours to confirm and book your slot.</p>
-            </div>
-            <div class="step-arrow">→</div>
-            <div class="step-card reveal">
-                <div class="step-num">04</div>
-                <h3>Go Live!</h3>
-                <p>Technician arrives, installs your connection — you're online within 48 hours.</p>
-            </div>
+        <!-- Train 1 — Shinkansen Bullet Train —  fast, bottom -->
+        <div class="hero-train-track htt-1">
+          <div class="hero-train-anim hta-1">
+            <svg width="200" height="44" viewBox="0 0 200 44" fill="none">
+              <!-- === SHINKANSEN === -->
+              <!-- Main body - sleek white capsule -->
+              <rect x="18" y="8" width="140" height="22" rx="3" fill="rgba(255,255,255,0.18)" />
+              <!-- Aerodynamic nose -->
+              <path d="M158 8 Q188 19 158 30 Z" fill="rgba(255,255,255,0.18)" />
+              <!-- Blue stripe along body -->
+              <rect x="18" y="12" width="145" height="5" fill="rgba(41,171,226,0.55)" />
+              <!-- Cab window -->
+              <path d="M158 12 Q175 19 158 21" fill="rgba(41,171,226,0.35)" />
+              <!-- Passenger windows -->
+              <rect x="22" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="36" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="50" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="64" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="78" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="92" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="106" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="120" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.5)" />
+              <rect x="134" y="14" width="9" height="6" rx="1.5" fill="rgba(41,171,226,0.4)" />
+              <!-- Bogies / wheels -->
+              <rect x="22" y="30" width="20" height="4" rx="1" fill="rgba(41,171,226,0.3)" />
+              <circle cx="26" cy="36" r="3.5" fill="rgba(41,171,226,0.45)" />
+              <circle cx="38" cy="36" r="3.5" fill="rgba(41,171,226,0.45)" />
+              <rect x="68" y="30" width="20" height="4" rx="1" fill="rgba(41,171,226,0.3)" />
+              <circle cx="72" cy="36" r="3.5" fill="rgba(41,171,226,0.45)" />
+              <circle cx="84" cy="36" r="3.5" fill="rgba(41,171,226,0.45)" />
+              <rect x="118" y="30" width="20" height="4" rx="1" fill="rgba(41,171,226,0.3)" />
+              <circle cx="122" cy="36" r="3.5" fill="rgba(41,171,226,0.45)" />
+              <circle cx="134" cy="36" r="3.5" fill="rgba(41,171,226,0.45)" />
+              <!-- Rail track with sleepers -->
+              <line x1="0" y1="40" x2="200" y2="40" stroke="rgba(41,171,226,0.25)" stroke-width="1.5" />
+              <line x1="0" y1="42" x2="200" y2="42" stroke="rgba(41,171,226,0.12)" stroke-width="1" />
+              <line x1="5" y1="40" x2="5" y2="43" stroke="rgba(41,171,226,0.2)" stroke-width="2" />
+              <line x1="18" y1="40" x2="18" y2="43" stroke="rgba(41,171,226,0.2)" stroke-width="2" />
+              <line x1="31" y1="40" x2="31" y2="43" stroke="rgba(41,171,226,0.2)" stroke-width="2" />
+              <line x1="44" y1="40" x2="44" y2="43" stroke="rgba(41,171,226,0.2)" stroke-width="2" />
+              <line x1="57" y1="40" x2="57" y2="43" stroke="rgba(41,171,226,0.2)" stroke-width="2" />
+              <line x1="70" y1="40" x2="70" y2="43" stroke="rgba(41,171,226,0.2)" stroke-width="2" />
+              <!-- Speed streaks ahead of nose -->
+              <line x1="172" y1="13" x2="198" y2="13" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"
+                stroke-linecap="round" />
+              <line x1="176" y1="17" x2="200" y2="17" stroke="rgba(255,255,255,0.18)" stroke-width="1"
+                stroke-linecap="round" />
+              <line x1="172" y1="21" x2="198" y2="21" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"
+                stroke-linecap="round" />
+              <line x1="178" y1="25" x2="200" y2="25" stroke="rgba(255,255,255,0.12)" stroke-width="1"
+                stroke-linecap="round" />
+              <!-- Pantograph / overhead wire -->
+              <line x1="60" y1="8" x2="60" y2="1" stroke="rgba(41,171,226,0.3)" stroke-width="0.8" />
+              <line x1="50" y1="1" x2="140" y2="1" stroke="rgba(41,171,226,0.2)" stroke-width="0.8" />
+              <line x1="100" y1="8" x2="100" y2="1" stroke="rgba(41,171,226,0.3)" stroke-width="0.8" />
+            </svg>
+          </div>
         </div>
-    </section>
 
-    <!-- ========== OPERATOR SECTION ========== -->
-    <section id="operators" class="operator-section">
-        <div class="op-bg-glow"></div>
-        <div class="op-inner">
-            <div class="op-text reveal">
-                <div class="section-eyebrow">For Agra Cable Operators & LCOs</div>
-                <h2 class="section-title">Become a <span>MaX Network</span><br>Partner in Agra</h2>
-                <p class="section-sub">Are you a local cable operator or internet entrepreneur in Agra? Partner with MaX
-                    Network to deliver RailWire's fiber internet in your area. Low investment, high returns.</p>
-
-                <div class="op-perks">
-                    <div class="op-perk reveal">
-                        <div class="op-perk-icon">💰</div>
-                        <div class="op-perk-text">
-                            <h4>Up to 40% Revenue Share</h4>
-                            <p>Earn on every active subscriber in your coverage area of Agra.</p>
-                        </div>
-                    </div>
-                    <div class="op-perk reveal">
-                        <div class="op-perk-icon">🔧</div>
-                        <div class="op-perk-text">
-                            <h4>Full Technical Backing</h4>
-                            <p>NOC access, training, and dedicated account management from day one.</p>
-                        </div>
-                    </div>
-                    <div class="op-perk reveal">
-                        <div class="op-perk-icon">📦</div>
-                        <div class="op-perk-text">
-                            <h4>Low CAPEX to Start</h4>
-                            <p>We provide the backbone. You provide last-mile. Minimal infrastructure investment needed.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="op-perk reveal">
-                        <div class="op-perk-icon">📊</div>
-                        <div class="op-perk-text">
-                            <h4>Real-Time Dashboard</h4>
-                            <p>Live subscriber analytics, billing tools, and support ticketing in one operator portal.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="op-form-wrap">
-                <div class="op-form-card reveal">
-                    <div class="op-form-hdr">
-                        <div class="op-badge">🤝 Partner Programme</div>
-                        <h3>Apply to be an Agra Partner</h3>
-                        <p>Our team will contact you within 24 hours.</p>
-                    </div>
-                    <form id="operatorForm" class="op-form-body">
-                        <div class="form-group">
-                            <label for="opName">Your Full Name <span class="req">*</span></label>
-                            <input type="text" id="opName" placeholder="Rajesh Kumar" required>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="opMobile">Mobile <span class="req">*</span></label>
-                                <input type="tel" id="opMobile" placeholder="+91 98765 43210" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="opEmail">Email <span class="req">*</span></label>
-                                <input type="email" id="opEmail" placeholder="you@business.com" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="opBusiness">Business / Company Name <span class="req">*</span></label>
-                            <input type="text" id="opBusiness" placeholder="Kumar Cable Networks, Agra" required>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="opCity">Area of Operation <span class="req">*</span></label>
-                                <input type="text" id="opCity" placeholder="e.g. Civil Lines, Agra" value="Agra"
-                                    required>
-                            </div>
-                            <div class="form-group">
-                                <label for="opType">Business Type</label>
-                                <select id="opType">
-                                    <option value="">Select...</option>
-                                    <option>Local Cable Operator (LCO)</option>
-                                    <option>Existing ISP</option>
-                                    <option>New Entrepreneur</option>
-                                    <option>Real Estate / Builder</option>
-                                    <option>Other</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="opSubscribers">Existing Subscriber Base</label>
-                            <select id="opSubscribers">
-                                <option value="">Select...</option>
-                                <option>0 — New / Startup</option>
-                                <option>1–100</option>
-                                <option>100–500</option>
-                                <option>500–2000</option>
-                                <option>2000+</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="opMessage">Coverage Area Description</label>
-                            <textarea id="opMessage" rows="3"
-                                placeholder="Describe your coverage in Agra, your existing infrastructure, and what you aim to achieve..."></textarea>
-                        </div>
-                        <button type="submit" class="op-submit-btn" id="opSubmitBtn">🤝 Submit Partnership
-                            Application</button>
-                        <p class="op-form-error" id="opFormError"></p>
-                    </form>
-                    <div class="op-success" id="opSuccess">
-                        <div class="op-success-icon">🎉</div>
-                        <h3>Application Received!</h3>
-                        <p>Our Agra partnership team will contact you within <strong>24 hours</strong>. Welcome aboard!
-                        </p>
-                        <div class="op-ref" id="opRef">Ref: MAX-OP-0000</div>
-                    </div>
-                </div>
-            </div>
+        <!-- Train 2 — Classic Indian Railways Steam Locomotive — medium speed -->
+        <div class="hero-train-track htt-2">
+          <div class="hero-train-anim hta-2">
+            <svg width="220" height="52" viewBox="0 0 220 52" fill="none">
+              <!-- === STEAM LOCOMOTIVE === -->
+              <!-- Tender (coal car behind) -->
+              <rect x="0" y="20" width="45" height="18" rx="2" fill="rgba(255,165,0,0.12)" />
+              <rect x="4" y="23" width="37" height="12" rx="1" fill="rgba(255,165,0,0.18)" />
+              <!-- Tender wheels -->
+              <circle cx="10" cy="40" r="4" fill="rgba(255,165,0,0.25)" />
+              <circle cx="24" cy="40" r="4" fill="rgba(255,165,0,0.25)" />
+              <circle cx="38" cy="40" r="4" fill="rgba(255,165,0,0.25)" />
+              <!-- Connector rod tender to loco -->
+              <rect x="44" y="27" width="6" height="4" fill="rgba(255,165,0,0.2)" />
+              <!-- === LOCOMOTIVE BODY === -->
+              <!-- Boiler - main round body -->
+              <rect x="50" y="16" width="80" height="22" rx="4" fill="rgba(255,165,0,0.18)" />
+              <!-- Boiler dome (steam dome) -->
+              <ellipse cx="100" cy="14" rx="10" ry="6" fill="rgba(255,165,0,0.28)" />
+              <!-- Sand dome -->
+              <ellipse cx="80" cy="15" rx="7" ry="5" fill="rgba(255,165,0,0.22)" />
+              <!-- Chimney / funnel -->
+              <rect x="54" y="6" width="8" height="12" rx="2" fill="rgba(255,165,0,0.3)" />
+              <rect x="51" y="4" width="14" height="4" rx="2" fill="rgba(255,165,0,0.35)" />
+              <!-- Steam puffs from chimney -->
+              <circle cx="55" cy="2" r="3" fill="rgba(255,255,255,0.1)" />
+              <circle cx="62" cy="1" r="2" fill="rgba(255,255,255,0.07)" />
+              <circle cx="68" cy="3" r="1.5" fill="rgba(255,255,255,0.05)" />
+              <!-- Cab (driver cabin) at rear -->
+              <rect x="128" y="10" width="28" height="28" rx="2" fill="rgba(255,165,0,0.22)" />
+              <rect x="133" y="14" width="8" height="7" rx="1" fill="rgba(0,0,0,0.2)" />
+              <rect x="146" y="14" width="8" height="7" rx="1" fill="rgba(0,0,0,0.2)" />
+              <!-- Headlight -->
+              <circle cx="52" cy="27" r="3" fill="rgba(255,220,80,0.5)" />
+              <!-- Connecting rod (piston) -->
+              <line x1="60" y1="38" x2="130" y2="38" stroke="rgba(255,165,0,0.4)" stroke-width="2" />
+              <!-- Big drive wheels -->
+              <circle cx="70" cy="42" r="7" fill="none" stroke="rgba(255,165,0,0.4)" stroke-width="2" />
+              <circle cx="70" cy="42" r="3" fill="rgba(255,165,0,0.3)" />
+              <circle cx="90" cy="42" r="7" fill="none" stroke="rgba(255,165,0,0.4)" stroke-width="2" />
+              <circle cx="90" cy="42" r="3" fill="rgba(255,165,0,0.3)" />
+              <circle cx="110" cy="42" r="7" fill="none" stroke="rgba(255,165,0,0.4)" stroke-width="2" />
+              <circle cx="110" cy="42" r="3" fill="rgba(255,165,0,0.3)" />
+              <!-- Front small wheels -->
+              <circle cx="56" cy="43" r="4" fill="none" stroke="rgba(255,165,0,0.3)" stroke-width="1.5" />
+              <!-- Rear wheels (cab) -->
+              <circle cx="134" cy="43" r="4" fill="none" stroke="rgba(255,165,0,0.3)" stroke-width="1.5" />
+              <circle cx="148" cy="43" r="4" fill="none" stroke="rgba(255,165,0,0.3)" stroke-width="1.5" />
+              <!-- === PASSENGER COACHES === -->
+              <!-- Coach 1 -->
+              <rect x="160" y="18" width="28" height="20" rx="2" fill="rgba(255,165,0,0.12)" />
+              <rect x="163" y="22" width="7" height="6" rx="1" fill="rgba(255,165,0,0.35)" />
+              <rect x="174" y="22" width="7" height="6" rx="1" fill="rgba(255,165,0,0.35)" />
+              <rect x="163" y="38" width="3" height="3" rx="1" fill="rgba(255,165,0,0.25)" />
+              <circle cx="166" cy="43" r="3" fill="rgba(255,165,0,0.25)" />
+              <circle cx="178" cy="43" r="3" fill="rgba(255,165,0,0.25)" />
+              <!-- Coach 2 -->
+              <rect x="191" y="18" width="28" height="20" rx="2" fill="rgba(255,165,0,0.1)" />
+              <rect x="194" y="22" width="7" height="6" rx="1" fill="rgba(255,165,0,0.28)" />
+              <rect x="205" y="22" width="7" height="6" rx="1" fill="rgba(255,165,0,0.28)" />
+              <circle cx="197" cy="43" r="3" fill="rgba(255,165,0,0.2)" />
+              <circle cx="209" cy="43" r="3" fill="rgba(255,165,0,0.2)" />
+              <!-- Track with wooden sleepers -->
+              <line x1="0" y1="48" x2="220" y2="48" stroke="rgba(255,165,0,0.2)" stroke-width="1.5" />
+              <line x1="0" y1="50" x2="220" y2="50" stroke="rgba(255,165,0,0.1)" stroke-width="1" />
+              <!-- sleepers -->
+              <line x1="8" y1="47" x2="8" y2="51" stroke="rgba(139,90,43,0.3)" stroke-width="3"
+                stroke-linecap="round" />
+              <line x1="22" y1="47" x2="22" y2="51" stroke="rgba(139,90,43,0.3)" stroke-width="3"
+                stroke-linecap="round" />
+              <line x1="36" y1="47" x2="36" y2="51" stroke="rgba(139,90,43,0.3)" stroke-width="3"
+                stroke-linecap="round" />
+              <line x1="50" y1="47" x2="50" y2="51" stroke="rgba(139,90,43,0.3)" stroke-width="3"
+                stroke-linecap="round" />
+              <line x1="64" y1="47" x2="64" y2="51" stroke="rgba(139,90,43,0.3)" stroke-width="3"
+                stroke-linecap="round" />
+              <line x1="78" y1="47" x2="78" y2="51" stroke="rgba(139,90,43,0.3)" stroke-width="3"
+                stroke-linecap="round" />
+            </svg>
+          </div>
         </div>
-    </section>
 
-    <!-- ========== CONTACT ========== -->
-    <section class="contact-section" id="contact">
-        <div class="contact-card">
-            <div class="contact-left">
-                <div class="section-eyebrow">Agra Support</div>
-                <h2>Need Help?<br>We're Here 24/7.</h2>
-                <p>Our Agra-based support team is available around the clock via call, WhatsApp, or email. Real people,
-                    real solutions.</p>
-            </div>
-            <div class="contact-right">
-                <a class="c-btn c-wa" href="https://wa.me/917060172681" target="_blank" rel="noopener">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-                        <path
-                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                    </svg>
-                    WhatsApp Us
-                </a>
-                <a class="c-btn c-call" href="tel:+917060172681">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-                        <path
-                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                    </svg>
-                    Call: 7060172681
-                </a>
-                <a class="c-btn c-email" href="mailto:railwiree@gmail.com">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-                        <path
-                            d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                    </svg>
-                    railwiree@gmail.com
-                </a>
-            </div>
+        <!-- Train 3 — Modern Metro / Subway train — slow, top area -->
+        <div class="hero-train-track htt-3">
+          <div class="hero-train-anim hta-3">
+            <svg width="230" height="46" viewBox="0 0 230 46" fill="none">
+              <!-- === METRO TRAIN === -->
+              <!-- Lead car - flat front -->
+              <rect x="0" y="8" width="58" height="26" rx="4" fill="rgba(120,180,255,0.14)" />
+              <!-- Front face with destination board -->
+              <rect x="2" y="10" width="10" height="6" rx="1" fill="rgba(120,180,255,0.35)" />
+              <rect x="14" y="8" width="20" height="6" rx="1" fill="rgba(50,120,255,0.3)" />
+              <!-- LED destination display -->
+              <rect x="15" y="9" width="18" height="4" rx="0.5" fill="rgba(0,255,180,0.25)" />
+              <!-- Large front windows -->
+              <rect x="36" y="10" width="18" height="14" rx="2" fill="rgba(120,180,255,0.4)" />
+              <!-- Colored stripe -->
+              <rect x="0" y="22" width="58" height="4" fill="rgba(80,140,255,0.45)" />
+              <!-- Door on lead car -->
+              <rect x="22" y="14" width="10" height="14" rx="1" fill="rgba(0,0,0,0.15)" />
+              <line x1="27" y1="14" x2="27" y2="28" stroke="rgba(120,180,255,0.3)" stroke-width="0.8" />
+              <!-- Car 2 -->
+              <rect x="62" y="8" width="55" height="26" rx="2" fill="rgba(120,180,255,0.11)" />
+              <rect x="64" y="22" width="55" height="4" fill="rgba(80,140,255,0.35)" />
+              <rect x="66" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.38)" />
+              <rect x="80" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.38)" />
+              <rect x="94" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.38)" />
+              <rect x="108" y="12" width="6" height="8" rx="1" fill="rgba(120,180,255,0.38)" />
+              <!-- Door car 2 -->
+              <rect x="87" y="12" width="8" height="16" rx="1" fill="rgba(0,0,0,0.12)" />
+              <line x1="91" y1="12" x2="91" y2="28" stroke="rgba(120,180,255,0.3)" stroke-width="0.8" />
+              <!-- Car 3 -->
+              <rect x="119" y="8" width="55" height="26" rx="2" fill="rgba(120,180,255,0.09)" />
+              <rect x="119" y="22" width="55" height="4" fill="rgba(80,140,255,0.28)" />
+              <rect x="122" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.32)" />
+              <rect x="136" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.32)" />
+              <rect x="150" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.32)" />
+              <rect x="164" y="12" width="6" height="8" rx="1" fill="rgba(120,180,255,0.32)" />
+              <rect x="143" y="12" width="8" height="16" rx="1" fill="rgba(0,0,0,0.1)" />
+              <!-- Car 4 -->
+              <rect x="177" y="8" width="52" height="26" rx="2" fill="rgba(120,180,255,0.07)" />
+              <rect x="177" y="22" width="52" height="4" fill="rgba(80,140,255,0.22)" />
+              <rect x="180" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.25)" />
+              <rect x="194" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.25)" />
+              <rect x="208" y="12" width="9" height="8" rx="1" fill="rgba(120,180,255,0.25)" />
+              <!-- Pantograph on car 2 -->
+              <line x1="80" y1="8" x2="73" y2="2" stroke="rgba(120,180,255,0.35)" stroke-width="0.8" />
+              <line x1="80" y1="8" x2="88" y2="2" stroke="rgba(120,180,255,0.35)" stroke-width="0.8" />
+              <line x1="73" y1="2" x2="88" y2="2" stroke="rgba(120,180,255,0.25)" stroke-width="1" />
+              <!-- overhead wire -->
+              <line x1="0" y1="2" x2="230" y2="2" stroke="rgba(120,180,255,0.15)" stroke-width="0.8" />
+              <!-- Bogies / wheels -->
+              <rect x="6" y="34" width="16" height="3" rx="1" fill="rgba(80,140,255,0.28)" />
+              <circle cx="9" cy="39" r="3.5" fill="rgba(80,140,255,0.35)" />
+              <circle cx="19" cy="39" r="3.5" fill="rgba(80,140,255,0.35)" />
+              <rect x="38" y="34" width="16" height="3" rx="1" fill="rgba(80,140,255,0.28)" />
+              <circle cx="41" cy="39" r="3.5" fill="rgba(80,140,255,0.35)" />
+              <circle cx="51" cy="39" r="3.5" fill="rgba(80,140,255,0.35)" />
+              <rect x="72" y="34" width="16" height="3" rx="1" fill="rgba(80,140,255,0.22)" />
+              <circle cx="75" cy="39" r="3.5" fill="rgba(80,140,255,0.28)" />
+              <circle cx="85" cy="39" r="3.5" fill="rgba(80,140,255,0.28)" />
+              <rect x="104" y="34" width="16" height="3" rx="1" fill="rgba(80,140,255,0.22)" />
+              <circle cx="107" cy="39" r="3.5" fill="rgba(80,140,255,0.28)" />
+              <circle cx="117" cy="39" r="3.5" fill="rgba(80,140,255,0.28)" />
+              <rect x="136" y="34" width="16" height="3" rx="1" fill="rgba(80,140,255,0.18)" />
+              <circle cx="139" cy="39" r="3.5" fill="rgba(80,140,255,0.22)" />
+              <circle cx="149" cy="39" r="3.5" fill="rgba(80,140,255,0.22)" />
+              <!-- Track -->
+              <line x1="0" y1="43" x2="230" y2="43" stroke="rgba(80,140,255,0.25)" stroke-width="1.5" />
+              <line x1="0" y1="45" x2="230" y2="45" stroke="rgba(80,140,255,0.12)" stroke-width="1" />
+            </svg>
+          </div>
         </div>
-    </section>
 
-    <!-- ========== FOOTER ========== -->
-    <footer>
-        <div class="footer-top">
-            <div class="footer-brand">
-                <!-- Inline text logo for footer — white version -->
-                <div class="footer-logo-inline">
-                    <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
-                        <polygon points="18,2 30,8 30,22 18,28 6,22 6,8" fill="rgba(41,171,226,0.2)" stroke="#29ABE2"
-                            stroke-width="1.8" />
-                        <circle cx="18" cy="16" r="3" fill="#29ABE2" />
-                        <path d="M13 11.5 Q18 8 23 11.5" stroke="#29ABE2" stroke-width="1.8" stroke-linecap="round"
-                            fill="none" />
-                        <path d="M9.5 7.5 Q18 2.5 26.5 7.5" stroke="rgba(41,171,226,0.5)" stroke-width="1.4"
-                            stroke-linecap="round" fill="none" />
-                    </svg>
-                    <div>
-                        <div class="footer-brand-name">Ma<span>X</span> Network</div>
-                        <div class="footer-brand-sub">powered by RailWire</div>
-                    </div>
-                </div>
-                <p>Bringing fiber broadband to every home and business in Agra, Uttar Pradesh.</p>
-                <div class="footer-railwire-logo">
-                    <img src="/railwire-logo.png" alt="RailWire — RailTel" class="footer-rw-img">
-                </div>
-            </div>
-            <div class="footer-col">
-                <h5>Services</h5>
-                <a href="#plans">Home Broadband</a>
-                <a href="#plans">Business Leased Line</a>
-                <a href="#operators">Operator Partnership</a>
-            </div>
-            <div class="footer-col">
-                <h5>Agra Coverage</h5>
-                <a href="#plans">Taj Ganj</a>
-                <a href="#plans">Civil Lines</a>
-                <a href="#plans">Sikandra</a>
-                <a href="#plans">Bodla & Fatehabad</a>
-                <a href="#plans">Kamla Nagar</a>
-            </div>
-            <div class="footer-col">
-                <h5>Company</h5>
-                <a href="#">About MaX Network</a>
-                <a href="#contact">Agra Support</a>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-            </div>
+        <!-- Train 4 — Futuristic Maglev / Hyperloop — very fast -->
+        <div class="hero-train-track htt-4">
+          <div class="hero-train-anim hta-4">
+            <svg width="180" height="36" viewBox="0 0 180 36" fill="none">
+              <!-- === MAGLEV === -->
+              <!-- Levitation glow beneath -->
+              <ellipse cx="90" cy="30" rx="80" ry="3" fill="rgba(180,100,255,0.15)" />
+              <!-- Main pod body — very aerodynamic -->
+              <path d="M10 14 Q30 8 90 8 L150 8 Q168 8 174 16 Q168 24 150 24 L90 24 Q30 24 10 18 Z"
+                fill="rgba(180,100,255,0.18)" />
+              <!-- Belly / underbody -->
+              <path d="M10 16 Q90 18 174 16 Q168 22 150 24 L90 24 Q30 24 10 18 Z" fill="rgba(180,100,255,0.1)" />
+              <!-- Colored accent stripe -->
+              <path d="M12 13 L168 13 Q174 16 168 15 L12 15 Z" fill="rgba(200,130,255,0.5)" />
+              <!-- Canopy / cockpit -->
+              <ellipse cx="148" cy="14" rx="18" ry="6" fill="rgba(180,100,255,0.25)" />
+              <ellipse cx="148" cy="14" rx="14" ry="4" fill="rgba(200,130,255,0.2)" />
+              <!-- Nose light -->
+              <circle cx="174" cy="16" r="2.5" fill="rgba(255,200,100,0.6)" />
+              <!-- Windows -->
+              <ellipse cx="50" cy="14" rx="8" ry="4" fill="rgba(200,130,255,0.22)" />
+              <ellipse cx="72" cy="14" rx="8" ry="4" fill="rgba(200,130,255,0.22)" />
+              <ellipse cx="96" cy="14" rx="8" ry="4" fill="rgba(200,130,255,0.22)" />
+              <ellipse cx="120" cy="14" rx="8" ry="4" fill="rgba(200,130,255,0.2)" />
+              <!-- Magnetic levitation pods -->
+              <rect x="20" y="23" width="20" height="4" rx="2" fill="rgba(180,100,255,0.3)" />
+              <rect x="60" y="23" width="20" height="4" rx="2" fill="rgba(180,100,255,0.3)" />
+              <rect x="100" y="23" width="20" height="4" rx="2" fill="rgba(180,100,255,0.25)" />
+              <rect x="140" y="23" width="20" height="4" rx="2" fill="rgba(180,100,255,0.25)" />
+              <!-- Glow lines under pods -->
+              <line x1="22" y1="27" x2="38" y2="27" stroke="rgba(180,100,255,0.5)" stroke-width="1.5" />
+              <line x1="62" y1="27" x2="78" y2="27" stroke="rgba(180,100,255,0.5)" stroke-width="1.5" />
+              <line x1="102" y1="27" x2="118" y2="27" stroke="rgba(180,100,255,0.4)" stroke-width="1.5" />
+              <line x1="142" y1="27" x2="158" y2="27" stroke="rgba(180,100,255,0.4)" stroke-width="1.5" />
+              <!-- Guideway / track (no wheels — hovering!) -->
+              <line x1="0" y1="30" x2="180" y2="30" stroke="rgba(180,100,255,0.3)" stroke-width="1.5" />
+              <line x1="0" y1="32" x2="180" y2="32" stroke="rgba(180,100,255,0.15)" stroke-width="1" />
+              <!-- Speed streaks -->
+              <line x1="0" y1="12" x2="8" y2="12" stroke="rgba(200,130,255,0.5)" stroke-width="1.5"
+                stroke-linecap="round" />
+              <line x1="0" y1="15" x2="6" y2="15" stroke="rgba(200,130,255,0.3)" stroke-width="1"
+                stroke-linecap="round" />
+              <line x1="0" y1="18" x2="8" y2="18" stroke="rgba(200,130,255,0.5)" stroke-width="1.5"
+                stroke-linecap="round" />
+            </svg>
+          </div>
         </div>
-        <div class="footer-bottom">
-            <p>© 2025 MaX Network, Agra. Broadband service powered by <span class="f-blue">RailWire</span> — RailTel
-                Corporation of India Ltd. &nbsp;|&nbsp; <span class="f-dim">Navratna PSU · Ministry of Railways, Govt.
-                    of India</span></p>
-        </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <!-- ========== CUSTOMER SIGNUP MODAL ========== -->
-    <div class="modal-overlay" id="modalOverlay">
-        <div class="modal" id="modalBox">
-            <div class="modal-hdr">
-                <button class="modal-close" id="modalCloseBtn" aria-label="Close">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14"
-                        height="14">
-                        <path d="M6 18L18 6M6 6l12 12" />
-                    </svg>
-                </button>
-                <div class="modal-logo-row">
-                    <div class="modal-brand-icon">
-                        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
-                            <polygon points="18,2 30,8 30,22 18,28 6,22 6,8" fill="rgba(41,171,226,0.15)"
-                                stroke="#29ABE2" stroke-width="1.8" />
-                            <circle cx="18" cy="16" r="3" fill="#29ABE2" />
-                            <path d="M13 11.5 Q18 8 23 11.5" stroke="#29ABE2" stroke-width="1.8" stroke-linecap="round"
-                                fill="none" />
-                        </svg>
-                    </div>
-                    <span class="modal-brand-text">Ma<span>X</span> Network <span class="modal-x-agra">·
-                            Agra</span></span>
-                </div>
-                <div class="modal-plan-tag" id="modalChip">MaX Standard — ₹699/month</div>
-                <h2>Register for Connection</h2>
-                <p>Fill in your details — our Agra team calls within 2 hours to confirm.</p>
-            </div>
+  <!-- ========== TRUST BAR ========== -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="ti-check">✓</span> Free Installation in Agra</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="ti-check">✓</span> No Hidden Charges</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="ti-check">✓</span> True Unlimited Data</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="ti-check">✓</span> Govt. of India Backed</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="ti-check">✓</span> 48-Hour Installation</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="ti-check">✓</span> GST Invoice Available</div>
+    </div>
+  </div>
 
-            <div class="modal-bdy">
-                <div id="formSection">
-                    <form id="regForm">
-                        <input type="hidden" id="hiddenPlan">
-                        <input type="hidden" id="hiddenType">
+  <!-- ========== PLANS ========== -->
+  <section class="plans-section" id="plans">
 
-                        <div class="f-section-lbl">Personal Info</div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="firstName">First Name <span class="req">*</span></label>
-                                <input type="text" id="firstName" placeholder="Ramesh" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="lastName">Last Name <span class="req">*</span></label>
-                                <input type="text" id="lastName" placeholder="Sharma" required>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="mobile">Mobile <span class="req">*</span></label>
-                                <input type="tel" id="mobile" placeholder="+91 98765 43210" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email <span class="req">*</span></label>
-                                <input type="email" id="email" placeholder="ramesh@email.com" required>
-                            </div>
-                        </div>
+    <div class="plans-hdr">
+      <div class="section-eyebrow">Agra Plans &amp; Pricing</div>
+      <h2 class="section-title">Choose Your <span>RailWire Plan</span></h2>
+      <p class="section-sub">Official RailWire plans · Free installation in Agra · Prices exclude 18% GST</p>
 
-                        <div class="f-section-lbl">Agra Installation Address</div>
-                        <div class="form-group">
-                            <label for="flat">Flat / House / Building <span class="req">*</span></label>
-                            <input type="text" id="flat" placeholder="Flat 4B, Raj Apartments" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="street">Street / Colony / Area <span class="req">*</span></label>
-                            <input type="text" id="street" placeholder="e.g. Kamla Nagar, Civil Lines..." required>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="city">City <span class="req">*</span></label>
-                                <input type="text" id="city" placeholder="Agra" value="Agra" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="pincode">PIN Code <span class="req">*</span></label>
-                                <input type="text" id="pincode" placeholder="282001" maxlength="6" required>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="state">State <span class="req">*</span></label>
-                                <select id="state" required>
-                                    <option value="Uttar Pradesh" selected>Uttar Pradesh</option>
-                                    <option value="">Other State</option>
-                                    <option>Delhi</option>
-                                    <option>Maharashtra</option>
-                                    <option>Karnataka</option>
-                                    <option>Tamil Nadu</option>
-                                    <option>Gujarat</option>
-                                    <option>Rajasthan</option>
-                                    <option>West Bengal</option>
-                                    <option>Telangana</option>
-                                    <option>Andhra Pradesh</option>
-                                    <option>Madhya Pradesh</option>
-                                    <option>Bihar</option>
-                                    <option>Punjab</option>
-                                    <option>Haryana</option>
-                                    <option>Kerala</option>
-                                    <option>Assam</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="installDate">Install Date</label>
-                                <input type="date" id="installDate">
-                            </div>
-                        </div>
-
-                        <div class="business-fields" id="bizFields">
-                            <div class="f-section-lbl">Business Details</div>
-                            <div class="form-group">
-                                <label for="company">Company Name <span class="req">*</span></label>
-                                <input type="text" id="company" placeholder="ABC Technologies Pvt. Ltd.">
-                            </div>
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="gst">GST Number</label>
-                                    <input type="text" id="gst" placeholder="09AAAAA0000A1Z5">
-                                </div>
-                                <div class="form-group">
-                                    <label for="connections">No. of Connections</label>
-                                    <select id="connections">
-                                        <option>1–5</option>
-                                        <option>5–20</option>
-                                        <option>20–50</option>
-                                        <option>50+</option>
-                                    </select>
-                                </div>
-                            </div>
-                            <div class="form-group">
-                                <label for="billingPref">Billing Preference</label>
-                                <select id="billingPref">
-                                    <option>Monthly</option>
-                                    <option>Quarterly (5% off)</option>
-                                    <option>Annual (15% off)</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <div class="f-section-lbl">Additional Info</div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="existing">Existing Connection?</label>
-                                <select id="existing">
-                                    <option value="">No — New Connection</option>
-                                    <option>Yes — Airtel</option>
-                                    <option>Yes — Jio</option>
-                                    <option>Yes — BSNL</option>
-                                    <option>Yes — ACT/Hathway</option>
-                                    <option>Yes — Other</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="referral">How did you hear about us?</label>
-                                <select id="referral">
-                                    <option value="">Select...</option>
-                                    <option>Agra Railway Station</option>
-                                    <option>Friend / Family Referral</option>
-                                    <option>Google Search</option>
-                                    <option>Social Media</option>
-                                    <option>Cable Operator</option>
-                                    <option>Other</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <button type="submit" class="submit-btn" id="submitBtn">🚀 Submit & Get Connected in
-                            Agra</button>
-                        <p class="form-error" id="formError"></p>
-                    </form>
-                </div>
-
-                <div class="success-screen" id="successScreen">
-                    <div class="success-svg">
-                        <svg viewBox="0 0 52 52" width="60" height="60">
-                            <circle cx="26" cy="26" r="25" fill="none" stroke="#29ABE2" stroke-width="2" />
-                            <path fill="none" stroke="#29ABE2" stroke-width="3" stroke-linecap="round"
-                                stroke-linejoin="round" d="M14 27l8 8 16-16" />
-                        </svg>
-                    </div>
-                    <h2>You're All Set!</h2>
-                    <p>Our Agra team will call you within <strong>2 hours</strong> to confirm installation details and
-                        schedule your connection.</p>
-                    <div class="ref-chip" id="refCode">Ref: MAX-2025-XXXXX</div>
-                    <p class="ref-note">Save this reference number for tracking.</p>
-                    <button class="btn-done" id="closeSuccessBtn">Done ✓</button>
-                </div>
-            </div>
-        </div>
+      <!-- Filter tabs -->
+      <div class="plan-tabs" id="planTabs" role="tablist">
+        <button class="plan-tab active" data-filter="all" role="tab">All Plans</button>
+        <button class="plan-tab" data-filter="unlimited" role="tab">Unlimited</button>
+        <button class="plan-tab" data-filter="50" role="tab">50 Mbps</button>
+        <button class="plan-tab" data-filter="75plus" role="tab">75+ Mbps</button>
+        <button class="plan-tab" data-filter="quarterly" role="tab">3-Month Deals</button>
+      </div>
     </div>
 
-    <!-- TOAST -->
-    <div class="toast" id="toast"></div>
+    <!-- Cards row -->
+    <div class="plans-overflow-wrap">
+      <div class="plans-row" id="plansRow">
 
-    <script type="module" src="/src/main.js"></script>
+        <!-- ───── STARTER ₹249 ───── -->
+        <div class="pcard" data-filter="all" id="pcard-1" data-plan="Starter 30Mbps (ID:800278)"
+          data-price="Rs249/mo+GST" data-type="home">
+          <div class="pcard-head" style="--cc:#7c3aed">
+            <span class="pcard-id-chip">ID 800278</span>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">30</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                1000 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">249</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;294 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                30 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                2 Mbps after FUP
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                24/7 support
+              </li>
+            </ul>
+            <button class="pcard-btn" id="pcBtn1">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── BASIC 50 ₹299 ───── -->
+        <div class="pcard" data-filter="50" id="pcard-2" data-plan="Basic 50Mbps (ID:800279)" data-price="Rs299/mo+GST"
+          data-type="home">
+          <div class="pcard-head" style="--cc:#0ea5e9">
+            <span class="pcard-id-chip">ID 800279</span>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">50</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                1000 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">299</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;353 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                50 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                2 Mbps after FUP
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                24/7 support
+              </li>
+            </ul>
+            <button class="pcard-btn" id="pcBtn2">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── UNLIMITED 20 ₹349 ───── -->
+        <div class="pcard" data-filter="unlimited" id="pcard-3" data-plan="Unlimited 20Mbps (ID:10782)"
+          data-price="Rs349/mo+GST" data-type="home">
+          <div class="pcard-head" style="--cc:#10b981">
+            <span class="pcard-id-chip">ID 10782</span>
+            <div class="pcard-badge-abs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              Unlimited
+            </div>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">20</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+                No FUP Cap
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">349</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;412 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                20 Mbps &mdash; truly unlimited
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                No FUP, no throttling
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Best for WFH &amp; streaming
+              </li>
+            </ul>
+            <button class="pcard-btn" id="pcBtn3">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── FAST 75 ₹399 ───── -->
+        <div class="pcard" data-filter="75plus" id="pcard-4" data-plan="Fast 75Mbps (ID:800280)"
+          data-price="Rs399/mo+GST" data-type="home">
+          <div class="pcard-head" style="--cc:#29ABE2">
+            <span class="pcard-id-chip">ID 800280</span>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">75</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                1000 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">399</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;471 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                75 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                5 Mbps after FUP
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                24/7 support
+              </li>
+            </ul>
+            <button class="pcard-btn" id="pcBtn4">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── GREETING 100 ₹399 ───── -->
+        <div class="pcard" data-filter="75plus" id="pcard-5" data-plan="Greeting 100Mbps/5000GB (ID:800099)"
+          data-price="Rs399/mo+GST" data-type="home">
+          <div class="pcard-head" style="--cc:#f59e0b">
+            <span class="pcard-id-chip">ID 800099</span>
+            <div class="pcard-badge-abs greeting-abs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12" />
+                <rect x="2" y="7" width="20" height="5" />
+                <line x1="12" y1="22" x2="12" y2="7" />
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+              </svg>
+              Greeting
+            </div>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">100</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                5000 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">399</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;471 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                100 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                5000 GB (1000 GB &times; 5)
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                10 Mbps after FUP
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Best value at 100 Mbps
+              </li>
+            </ul>
+            <button class="pcard-btn pcard-btn-amber" id="pcBtn5">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── STANDARD 50 ₹449 POPULAR ───── -->
+        <div class="pcard pcard-popular" data-filter="50" id="pcard-6" data-plan="Standard 50Mbps/3072GB (ID:11458)"
+          data-price="Rs449/mo+GST" data-type="home">
+          <div class="pcard-popular-ribbon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+            </svg>
+            Most Popular in Agra
+          </div>
+          <div class="pcard-head" style="--cc:#29ABE2">
+            <span class="pcard-id-chip">ID 11458</span>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">50</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                3072 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">449</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;530 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                50 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                3072 GB &mdash; 3&times; more data
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                24/7 phone &amp; chat support
+              </li>
+            </ul>
+            <button class="pcard-btn pcard-btn-filled" id="pcBtn6">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── POWER 100 ₹499 ───── -->
+        <div class="pcard" data-filter="75plus" id="pcard-7" data-plan="Power 100Mbps/1500GB (ID:800281)"
+          data-price="Rs499/mo+GST" data-type="home">
+          <div class="pcard-head" style="--cc:#0077B6">
+            <span class="pcard-id-chip">ID 800281</span>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">100</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                1500 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">499</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;589 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                100 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                5 Mbps after FUP
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                24/7 support
+              </li>
+            </ul>
+            <button class="pcard-btn" id="pcBtn7">Get This Plan</button>
+          </div>
+        </div>
+
+        <!-- ───── ULTRA 100 ₹749 ───── -->
+        <div class="pcard" data-filter="75plus" id="pcard-8" data-plan="Ultra 100Mbps/3072GB (ID:11470)"
+          data-price="Rs749/mo+GST" data-type="home">
+          <div class="pcard-head" style="--cc:#1e293b">
+            <span class="pcard-id-chip">ID 11470</span>
+            <div class="pcard-badge-abs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              Premium
+            </div>
+            <div class="pcard-speed-wrap">
+              <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="pcard-mbps">100</span>
+              <span class="pcard-mbps-unit">Mbps</span>
+            </div>
+            <div class="pcard-data-row">
+              <span class="pcard-data-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                3072 GB
+              </span>
+              <span class="pcard-validity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                30 Days
+              </span>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <div class="pcard-price-row">
+              <span class="pcard-sym">&#8377;</span><span class="pcard-num">749</span><span class="pcard-mo">/mo</span>
+            </div>
+            <p class="pcard-gst">excl. GST &nbsp;&middot;&nbsp; &#8377;884 billed</p>
+            <ul class="pcard-feats">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                100 Mbps peak speed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                10 Mbps after FUP
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Free Agra installation
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Priority 24/7 support
+              </li>
+            </ul>
+            <button class="pcard-btn" id="pcBtn8">Get This Plan</button>
+          </div>
+        </div>
+
+
+
+      </div><!-- /plans-row -->
+    </div><!-- /overflow-wrap -->
+
+    <!-- ═══════ FEATURED DEAL — 2-MONTH PLAN ═══════ -->
+    <div class="quarterly-deal-wrap" id="quarterlyDeal">
+      <div class="quarterly-deal-card" id="qDealCard">
+
+        <!-- Left accent bar -->
+        <div class="qd-accent"></div>
+
+        <!-- Badge above -->
+        <div class="qd-badge-row">
+          <span class="qd-badge">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+            </svg>
+            Limited Time Offer
+          </span>
+          <span class="qd-save-chip">Save on 2-Month Bundle</span>
+        </div>
+
+        <!-- Main content row -->
+        <div class="qd-inner">
+
+          <!-- Left: speed + plan name -->
+          <div class="qd-left">
+            <div class="qd-speed-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" class="qd-wifi-icon">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="qd-mbps">50</span>
+              <span class="qd-mbps-unit">Mbps</span>
+            </div>
+            <div class="qd-plan-label">Bi-Monthly Broadband</div>
+            <div class="qd-validity-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" width="13" height="13">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              60 Days Validity &nbsp;&middot;&nbsp; 2 Months, No Renewals
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="qd-divider"></div>
+
+          <!-- Center: features -->
+          <div class="qd-feats">
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              50 Mbps peak download speed
+            </div>
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              No monthly renewal hassle
+            </div>
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Free Agra installation included
+            </div>
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              24/7 priority support
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="qd-divider"></div>
+
+          <!-- Right: price + CTA -->
+          <div class="qd-right">
+            <div class="qd-price-main">
+              <span class="qd-sym">&#8377;</span>
+              <span class="qd-num">1,500</span>
+            </div>
+            <div class="qd-price-sub">for 2 months &nbsp;&middot;&nbsp; excl. GST</div>
+            <div class="qd-effective">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" width="11" height="11">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                <polyline points="16 7 22 7 22 13" />
+              </svg>
+              &#8377;750/mo effective
+            </div>
+            <div class="qd-gst">&#8377;1,770 billed incl. GST (18%)</div>
+            <button class="qd-cta-btn" data-plan="Bimonthly 50Mbps 60 Days" data-price="Rs1500/2months+GST"
+              data-type="home" id="qDealBtn">
+              Get This Deal
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" width="15" height="15">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+
+        </div><!-- /qd-inner -->
+      </div><!-- /quarterly-deal-card -->
+    </div><!-- /quarterly-deal-wrap -->
+
+    <!-- ═══════ NEW FEATURED DEAL — 3-MONTH PLAN ₹1,999 ═══════ -->
+    <div class="quarterly-deal-wrap" id="quarterlyDeal2" style="margin-top:16px">
+      <div class="quarterly-deal-card" id="qDealCard2"
+        style="border-color:rgba(245,158,11,0.4);background:linear-gradient(135deg,rgba(245,158,11,0.08) 0%,rgba(15,23,42,0.95) 100%)">
+
+        <!-- Left accent bar -->
+        <div class="qd-accent" style="background:linear-gradient(180deg,#f59e0b,#d97706)"></div>
+
+        <!-- Badge above -->
+        <div class="qd-badge-row">
+          <span class="qd-badge"
+            style="background:rgba(245,158,11,0.15);color:#f59e0b;border-color:rgba(245,158,11,0.3)">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+            </svg>
+            Best Value
+          </span>
+          <span class="qd-save-chip"
+            style="background:rgba(245,158,11,0.1);color:#f59e0b;border-color:rgba(245,158,11,0.25)">Maximum Savings —
+            3-Month Bundle</span>
+        </div>
+
+        <!-- Main content row -->
+        <div class="qd-inner">
+
+          <!-- Left: speed + plan name -->
+          <div class="qd-left">
+            <div class="qd-speed-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" class="qd-wifi-icon">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+              <span class="qd-mbps" style="color:#f59e0b">100</span>
+              <span class="qd-mbps-unit">Mbps</span>
+            </div>
+            <div class="qd-plan-label">Quarterly Premium</div>
+            <div class="qd-validity-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" width="13" height="13">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              90 Days Validity &nbsp;&middot;&nbsp; 3 Months, No Renewals
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="qd-divider"></div>
+
+          <!-- Center: features -->
+          <div class="qd-feats">
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              100 Mbps peak download speed
+            </div>
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              3 months — zero renewal stress
+            </div>
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Free Agra installation included
+            </div>
+            <div class="qd-feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              24/7 priority support
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="qd-divider"></div>
+
+          <!-- Right: price + CTA -->
+          <div class="qd-right">
+            <div class="qd-price-main">
+              <span class="qd-sym" style="color:#f59e0b">&#8377;</span>
+              <span class="qd-num" style="color:#f59e0b">1,999</span>
+            </div>
+            <div class="qd-price-sub">for 3 months &nbsp;&middot;&nbsp; excl. GST</div>
+            <div class="qd-effective">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" width="11" height="11">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                <polyline points="16 7 22 7 22 13" />
+              </svg>
+              &#8377;666/mo effective
+            </div>
+            <div class="qd-gst">&#8377;2,359 billed incl. GST (18%)</div>
+            <button class="qd-cta-btn"
+              style="background:linear-gradient(135deg,#f59e0b,#d97706);box-shadow:0 8px 24px rgba(245,158,11,0.35)"
+              data-plan="Quarterly Premium 100Mbps 90 Days" data-price="Rs1999/3months+GST" data-type="home"
+              id="qDealBtn2">
+              Get This Deal
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" width="15" height="15">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+
+        </div><!-- /qd-inner -->
+      </div><!-- /quarterly-deal-card -->
+    </div><!-- /quarterly-deal-wrap 2 -->
+
+
+    <p class="plans-gst-note">
+      <svg style="width:13px;height:13px;vertical-align:middle;margin-right:4px" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <line x1="12" y1="8" x2="12" y2="12" />
+        <line x1="12" y1="16" x2="12.01" y2="16" />
+      </svg>
+      Prices exclude 18% GST. Package IDs are official RailWire identifiers. Plans subject to availability in your Agra
+      locality.
+    </p>
+  </section>
+
+  <!-- ========== WHY MAX ========== -->
+  <section id="features" class="features-section">
+    <div class="section-eyebrow">Why Choose MaX in Agra</div>
+    <h2 class="section-title">The <span>MaX Network</span> Advantage</h2>
+    <p class="section-sub">Agra's most trusted broadband — powered by RailTel's fiber running along the railway
+      backbone through the city.</p>
+
+    <div class="feats-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon">🚄</div>
+        <h3>Railway-Grade Fiber</h3>
+        <p>Our fiber runs along the Indian Railways OFC corridor through Agra — the most resilient backbone in
+          the country.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">🔒</div>
+        <h3>Enterprise Security</h3>
+        <p>WPA3 encryption and government-grade firewall protection. Your Agra connection is always safe and
+          private.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">♾️</div>
+        <h3>True Unlimited Data</h3>
+        <p>No FUP, no throttling, no data caps. Stream, game, work from home without ever worrying about limits.
+        </p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">🛠️</div>
+        <h3>Free Installation</h3>
+        <p>Certified technicians visit your Agra address within 48 hours — full setup at zero extra cost.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">📞</div>
+        <h3>Local 24/7 Support</h3>
+        <p>Agra-based support team available via call, WhatsApp or email round the clock — no IVR, real people.
+        </p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">🧾</div>
+        <h3>GST-Ready Billing</h3>
+        <p>Proper GST invoices on every plan — ideal for home offices, shops, and businesses across Agra.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section id="how" class="hiw-section">
+    <div class="section-eyebrow light">Getting Connected in Agra</div>
+    <h2 class="section-title light">Go Live in <span>4 Easy Steps</span></h2>
+    <p class="section-sub light-sub">From sign-up to surfing — we make it seamless.</p>
+
+    <div class="steps-wrap">
+      <div class="step-card reveal">
+        <div class="step-num">01</div>
+        <h3>Choose Your Plan</h3>
+        <p>Pick the speed that fits your budget. No lock-in, no surprises.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step-card reveal">
+        <div class="step-num">02</div>
+        <h3>Submit Your Details</h3>
+        <p>Fill in your Agra address and preferred installation date in our quick form.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step-card reveal">
+        <div class="step-num">03</div>
+        <h3>We Call You Back</h3>
+        <p>Our Agra team calls within 2 hours to confirm and book your slot.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step-card reveal">
+        <div class="step-num">04</div>
+        <h3>Go Live!</h3>
+        <p>Technician arrives, installs your connection — you're online within 48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OPERATOR SECTION ========== -->
+  <section id="operators" class="operator-section">
+    <div class="op-bg-glow"></div>
+    <div class="op-inner">
+      <div class="op-text reveal">
+        <div class="section-eyebrow">For Agra Cable Operators & LCOs</div>
+        <h2 class="section-title">Become a <span>MaX Network</span><br>Partner in Agra</h2>
+        <p class="section-sub">Are you a local cable operator or internet entrepreneur in Agra? Partner with MaX
+          Network to deliver RailWire's fiber internet in your area. Low investment, high returns.</p>
+
+        <div class="op-perks">
+          <div class="op-perk reveal">
+            <div class="op-perk-icon">💰</div>
+            <div class="op-perk-text">
+              <h4>Up to 40% Revenue Share</h4>
+              <p>Earn on every active subscriber in your coverage area of Agra.</p>
+            </div>
+          </div>
+          <div class="op-perk reveal">
+            <div class="op-perk-icon">🔧</div>
+            <div class="op-perk-text">
+              <h4>Full Technical Backing</h4>
+              <p>NOC access, training, and dedicated account management from day one.</p>
+            </div>
+          </div>
+          <div class="op-perk reveal">
+            <div class="op-perk-icon">📦</div>
+            <div class="op-perk-text">
+              <h4>Low CAPEX to Start</h4>
+              <p>We provide the backbone. You provide last-mile. Minimal infrastructure investment needed.
+              </p>
+            </div>
+          </div>
+          <div class="op-perk reveal">
+            <div class="op-perk-icon">📊</div>
+            <div class="op-perk-text">
+              <h4>Real-Time Dashboard</h4>
+              <p>Live subscriber analytics, billing tools, and support ticketing in one operator portal.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="op-form-wrap">
+        <div class="op-form-card reveal">
+          <div class="op-form-hdr">
+            <div class="op-badge">🤝 Partner Programme</div>
+            <h3>Apply to be an Agra Partner</h3>
+            <p>Our team will contact you within 24 hours.</p>
+          </div>
+          <form id="operatorForm" class="op-form-body">
+            <div class="form-group">
+              <label for="opName">Your Full Name <span class="req">*</span></label>
+              <input type="text" id="opName" placeholder="Rajesh Kumar" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="opMobile">Mobile <span class="req">*</span></label>
+                <input type="tel" id="opMobile" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="form-group">
+                <label for="opEmail">Email <span class="req">*</span></label>
+                <input type="email" id="opEmail" placeholder="you@business.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="opBusiness">Business / Company Name <span class="req">*</span></label>
+              <input type="text" id="opBusiness" placeholder="Kumar Cable Networks, Agra" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="opCity">Area of Operation <span class="req">*</span></label>
+                <input type="text" id="opCity" placeholder="e.g. Civil Lines, Agra" value="Agra" required>
+              </div>
+              <div class="form-group">
+                <label for="opType">Business Type</label>
+                <select id="opType">
+                  <option value="">Select...</option>
+                  <option>Local Cable Operator (LCO)</option>
+                  <option>Existing ISP</option>
+                  <option>New Entrepreneur</option>
+                  <option>Real Estate / Builder</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="opSubscribers">Existing Subscriber Base</label>
+              <select id="opSubscribers">
+                <option value="">Select...</option>
+                <option>0 — New / Startup</option>
+                <option>1–100</option>
+                <option>100–500</option>
+                <option>500–2000</option>
+                <option>2000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="opMessage">Coverage Area Description</label>
+              <textarea id="opMessage" rows="3"
+                placeholder="Describe your coverage in Agra, your existing infrastructure, and what you aim to achieve..."></textarea>
+            </div>
+            <button type="submit" class="op-submit-btn" id="opSubmitBtn">🤝 Submit Partnership
+              Application</button>
+            <p class="op-form-error" id="opFormError"></p>
+          </form>
+          <div class="op-success" id="opSuccess">
+            <div class="op-success-icon">🎉</div>
+            <h3>Application Received!</h3>
+            <p>Our Agra partnership team will contact you within <strong>24 hours</strong>. Welcome aboard!
+            </p>
+            <div class="op-ref" id="opRef">Ref: MAX-OP-0000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-card">
+      <div class="contact-left">
+        <div class="section-eyebrow">Agra Support</div>
+        <h2>Need Help?<br>We're Here 24/7.</h2>
+        <p>Our Agra-based support team is available around the clock via call, WhatsApp, or email. Real people,
+          real solutions.</p>
+      </div>
+      <div class="contact-right">
+        <a class="c-btn c-wa" href="https://wa.me/917060172681" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          WhatsApp Us
+        </a>
+        <a class="c-btn c-call" href="tel:+917060172681">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path
+              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+          </svg>
+          Call: 7060172681
+        </a>
+        <a class="c-btn c-email" href="mailto:railwiree@gmail.com">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+          railwiree@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <!-- Inline text logo for footer — white version -->
+        <div class="footer-logo-inline">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 30,8 30,22 18,28 6,22 6,8" fill="rgba(41,171,226,0.2)" stroke="#29ABE2"
+              stroke-width="1.8" />
+            <circle cx="18" cy="16" r="3" fill="#29ABE2" />
+            <path d="M13 11.5 Q18 8 23 11.5" stroke="#29ABE2" stroke-width="1.8" stroke-linecap="round" fill="none" />
+            <path d="M9.5 7.5 Q18 2.5 26.5 7.5" stroke="rgba(41,171,226,0.5)" stroke-width="1.4" stroke-linecap="round"
+              fill="none" />
+          </svg>
+          <div>
+            <div class="footer-brand-name">Ma<span>X</span> Network</div>
+            <div class="footer-brand-sub">powered by RailWire</div>
+          </div>
+        </div>
+        <p>Bringing fiber broadband to every home and business in Agra, Uttar Pradesh.</p>
+        <div class="footer-railwire-logo">
+          <img src="/railwire-logo.png" alt="RailWire — RailTel" class="footer-rw-img">
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="#plans">Home Broadband</a>
+        <a href="#plans">Business Leased Line</a>
+        <a href="#operators">Operator Partnership</a>
+      </div>
+      <div class="footer-col">
+        <h5>Agra Coverage</h5>
+        <a href="#plans">Taj Ganj</a>
+        <a href="#plans">Civil Lines</a>
+        <a href="#plans">Sikandra</a>
+        <a href="#plans">Bodla & Fatehabad</a>
+        <a href="#plans">Kamla Nagar</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#">About MaX Network</a>
+        <a href="#contact">Agra Support</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MaX Network, Agra. Broadband service powered by <span class="f-blue">RailWire</span> — RailTel
+        Corporation of India Ltd. &nbsp;|&nbsp; <span class="f-dim">Navratna PSU · Ministry of Railways, Govt.
+          of India</span></p>
+    </div>
+  </footer>
+
+  <!-- ========== CUSTOMER SIGNUP MODAL ========== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modalBox">
+      <div class="modal-hdr">
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14" height="14">
+            <path d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="modal-logo-row">
+          <div class="modal-brand-icon">
+            <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+              <polygon points="18,2 30,8 30,22 18,28 6,22 6,8" fill="rgba(41,171,226,0.15)" stroke="#29ABE2"
+                stroke-width="1.8" />
+              <circle cx="18" cy="16" r="3" fill="#29ABE2" />
+              <path d="M13 11.5 Q18 8 23 11.5" stroke="#29ABE2" stroke-width="1.8" stroke-linecap="round" fill="none" />
+            </svg>
+          </div>
+          <span class="modal-brand-text">Ma<span>X</span> Network <span class="modal-x-agra">·
+              Agra</span></span>
+        </div>
+        <div class="modal-plan-tag" id="modalChip">MaX Standard — ₹699/month</div>
+        <h2>Register for Connection</h2>
+        <p>Fill in your details — our Agra team calls within 2 hours to confirm.</p>
+      </div>
+
+      <div class="modal-bdy">
+        <div id="formSection">
+          <form id="regForm">
+            <input type="hidden" id="hiddenPlan">
+            <input type="hidden" id="hiddenType">
+
+            <div class="f-section-lbl">Personal Info</div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name <span class="req">*</span></label>
+                <input type="text" id="firstName" placeholder="Ramesh" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name <span class="req">*</span></label>
+                <input type="text" id="lastName" placeholder="Sharma" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="mobile">Mobile <span class="req">*</span></label>
+                <input type="tel" id="mobile" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" placeholder="ramesh@email.com" required>
+              </div>
+            </div>
+
+            <div class="f-section-lbl">Agra Installation Address</div>
+            <div class="form-group">
+              <label for="flat">Flat / House / Building <span class="req">*</span></label>
+              <input type="text" id="flat" placeholder="Flat 4B, Raj Apartments" required>
+            </div>
+            <div class="form-group">
+              <label for="street">Street / Colony / Area <span class="req">*</span></label>
+              <input type="text" id="street" placeholder="e.g. Kamla Nagar, Civil Lines..." required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="city">City <span class="req">*</span></label>
+                <input type="text" id="city" placeholder="Agra" value="Agra" required>
+              </div>
+              <div class="form-group">
+                <label for="pincode">PIN Code <span class="req">*</span></label>
+                <input type="text" id="pincode" placeholder="282001" maxlength="6" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="state">State <span class="req">*</span></label>
+                <select id="state" required>
+                  <option value="Uttar Pradesh" selected>Uttar Pradesh</option>
+                  <option value="">Other State</option>
+                  <option>Delhi</option>
+                  <option>Maharashtra</option>
+                  <option>Karnataka</option>
+                  <option>Tamil Nadu</option>
+                  <option>Gujarat</option>
+                  <option>Rajasthan</option>
+                  <option>West Bengal</option>
+                  <option>Telangana</option>
+                  <option>Andhra Pradesh</option>
+                  <option>Madhya Pradesh</option>
+                  <option>Bihar</option>
+                  <option>Punjab</option>
+                  <option>Haryana</option>
+                  <option>Kerala</option>
+                  <option>Assam</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="installDate">Install Date</label>
+                <input type="date" id="installDate">
+              </div>
+            </div>
+
+            <div class="business-fields" id="bizFields">
+              <div class="f-section-lbl">Business Details</div>
+              <div class="form-group">
+                <label for="company">Company Name <span class="req">*</span></label>
+                <input type="text" id="company" placeholder="ABC Technologies Pvt. Ltd.">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="gst">GST Number</label>
+                  <input type="text" id="gst" placeholder="09AAAAA0000A1Z5">
+                </div>
+                <div class="form-group">
+                  <label for="connections">No. of Connections</label>
+                  <select id="connections">
+                    <option>1–5</option>
+                    <option>5–20</option>
+                    <option>20–50</option>
+                    <option>50+</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="billingPref">Billing Preference</label>
+                <select id="billingPref">
+                  <option>Monthly</option>
+                  <option>Quarterly (5% off)</option>
+                  <option>Annual (15% off)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="f-section-lbl">Additional Info</div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="existing">Existing Connection?</label>
+                <select id="existing">
+                  <option value="">No — New Connection</option>
+                  <option>Yes — Airtel</option>
+                  <option>Yes — Jio</option>
+                  <option>Yes — BSNL</option>
+                  <option>Yes — ACT/Hathway</option>
+                  <option>Yes — Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="referral">How did you hear about us?</label>
+                <select id="referral">
+                  <option value="">Select...</option>
+                  <option>Agra Railway Station</option>
+                  <option>Friend / Family Referral</option>
+                  <option>Google Search</option>
+                  <option>Social Media</option>
+                  <option>Cable Operator</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">🚀 Submit & Get Connected in
+              Agra</button>
+            <p class="form-error" id="formError"></p>
+          </form>
+        </div>
+
+        <div class="success-screen" id="successScreen">
+          <div class="success-svg">
+            <svg viewBox="0 0 52 52" width="60" height="60">
+              <circle cx="26" cy="26" r="25" fill="none" stroke="#29ABE2" stroke-width="2" />
+              <path fill="none" stroke="#29ABE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                d="M14 27l8 8 16-16" />
+            </svg>
+          </div>
+          <h2>You're All Set!</h2>
+          <p>Our Agra team will call you within <strong>2 hours</strong> to confirm installation details and
+            schedule your connection.</p>
+          <div class="ref-chip" id="refCode">Ref: MAX-2025-XXXXX</div>
+          <p class="ref-note">Save this reference number for tracking.</p>
+          <button class="btn-done" id="closeSuccessBtn">Done ✓</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="/src/main.js"></script>
 </body>
 
 </html>
